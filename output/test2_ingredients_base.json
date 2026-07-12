@@ -1,0 +1,37 @@
+{
+  "ingredients": [
+    {
+      "name": "tomato",
+      "category": "vegetable"
+    },
+    {
+      "name": "bell pepper",
+      "category": "vegetable"
+    },
+    {
+      "name": "corn",
+      "category": "vegetable"
+    },
+    {
+      "name": "mushroom",
+      "category": "vegetable"
+    },
+    {
+      "name": "cheese",
+      "category": "dairy"
+    },
+    {
+      "name": "sausage",
+      "category": "meat"
+    },
+    {
+      "name": "water",
+      "category": "beverage"
+    },
+    {
+      "name": "orange juice",
+      "category": "beverage"
+    }
+  ],
+  "uncertain_items": []
+}

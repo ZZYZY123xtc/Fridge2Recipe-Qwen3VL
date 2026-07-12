@@ -1,0 +1,31 @@
+请将下面的英文菜谱推荐结果翻译成自然、清晰、适合中文用户阅读的中文。
+
+要求：
+1. 保留原有结构，不要新增不存在的菜谱或步骤。
+2. 菜谱标题翻译成中文。
+3. 食材名翻译成中文。
+4. 制作步骤翻译成中文。
+5. 推荐理由翻译成中文。
+6. 不要自由发挥，不要添加数据库中没有的信息。
+7. 如果英文中有少量无法确定的专有名词，可以保留英文并在括号中简单解释。
+
+英文推荐结果如下：
+{recipe_result}
+
+
+请将下面的英文菜谱推荐结果翻译并本地化成自然中文。需要保留两类输出：A类是最匹配菜谱，B类是推荐匹配菜谱。解释清楚B类默认用户家中有米饭、面条、面粉等常温储备食材。
+
+Detected photo ingredients: bok choy, broccoli, cauliflower, meat
+Mode: dual-output
+Section A: Strict best matches use only detected photo ingredients plus common seasonings/aromatics.
+Section B: Recommended matches may additionally assume room-temperature staples such as rice, noodles, pasta, flour and bread.
+
+================================================================================
+A. Strict Best Matches
+================================================================================
+No candidates found.
+
+================================================================================
+B. Recommended Matches With Room-Temperature Pantry Staples
+================================================================================
+No candidates found.

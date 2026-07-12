@@ -1,0 +1,14 @@
+Detected photo ingredients: bok choy, broccoli, cauliflower, meat
+Mode: dual-output
+Section A: Strict best matches use only detected photo ingredients plus common seasonings/aromatics.
+Section B: Recommended matches may additionally assume room-temperature staples such as rice, noodles, pasta, flour and bread.
+
+================================================================================
+A. Strict Best Matches
+================================================================================
+No candidates found.
+
+================================================================================
+B. Recommended Matches With Room-Temperature Pantry Staples
+================================================================================
+No candidates found.

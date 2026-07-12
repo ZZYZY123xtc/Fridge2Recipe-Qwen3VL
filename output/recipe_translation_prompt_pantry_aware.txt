@@ -1,0 +1,104 @@
+请将下面的英文菜谱推荐结果翻译成自然、清晰、适合中文用户阅读的中文。
+
+要求：
+1. 保留原有结构，不要新增不存在的菜谱或步骤。
+2. 菜谱标题翻译成中文。
+3. 食材名翻译成中文。
+4. 制作步骤翻译成中文。
+5. 推荐理由翻译成中文。
+6. 不要自由发挥，不要添加数据库中没有的信息。
+7. 如果英文中有少量无法确定的专有名词，可以保留英文并在括号中简单解释。
+
+英文推荐结果如下：
+{recipe_result}
+
+
+Please translate and localize the following recipe recommendation result into natural Chinese:
+
+Detected core ingredients: chicken, egg, onion, rice, tomato
+Recommendation mode: pantry-aware
+Note: common pantry seasonings such as salt, oil, vinegar, sugar and pepper are assumed to be available.
+
+Recommendation 1: Millet-Scallion Pancakes
+Score: 0.78
+Matched core ingredients: egg, onion, rice
+Ignored pantry staples: oil, salt, sugar
+Original ingredients text:
+['3/4 cup millet', '1 1/2 teaspoon kosher salt, plus more', '1/3 cup reduced-sodium soy sauce', '3 tablespoons unseasoned rice vinegar', '2 teaspoons sugar', '2 teaspoons toasted sesame seeds', '1 teaspoon Sriracha', '8 scallions, thinly sliced, divided, plus more for serving', '2 large eggs', '6 tablespoons buttermilk', '3 tablespoons cornstarch', '1 tablespoon toasted sesame oil', '6 tablespoons vegetable oil']
+Steps:
+1. Cook millet in a large saucepan of boiling salted water, stirring occasionally, until tender, 15–20 minutes; drain, shaking off as much water as possible.
+2. Spread out on a rimmed baking sheet and let cool.
+3. Meanwhile, whisk soy sauce, vinegar, sugar, sesame seeds, Sriracha, and 1/4 of scallions in a small bowl; set sauce aside.
+4. Whisk eggs, buttermilk, cornstarch, sesame oil, and 1 1/2 teaspoon salt in a medium bowl.
+5. Fold in millet and 3/4 of scallions.
+6. Working in 3 batches, heat 2 tablespoons vegetable oil in a large nonstick skillet or well-seasoned cast-iron pan over medium-high heat.
+7. Add heaping spoonfuls of millet batter to skillet, press to 1/4" thickness, and cook until golden brown, about 3 minutes per side; transfer to a paper towel–lined plate.
+8. Sprinkle pancakes with more scallions and serve with reserved sauce.
+
+Recommendation 2: Paella with Tomatoes and Eggs
+Score: 0.735
+Matched core ingredients: egg, onion, rice, tomato
+Optional/missing core ingredients: garlic
+Ignored pantry staples: oil, pepper, salt
+Original ingredients text:
+['3 1/2 cups vegetable stock or water, plus more if needed', 'Large pinch saffron threads (optional)', '1 pound fresh tomatoes, cored, cut into thick wedges, and seeded', 'Salt and pepper', '4 tablespoons olive oil', '1 onion, chopped', '1 tablespoon minced garlic', '1 tablespoon tomato paste', '2 teaspoons smoked or other paprika', '2 cups Spanish or other short-grain white rice or parcooked short-grain brown rice', '4–6 eggs', 'Chopped fresh parsley for garnish']
+Steps:
+1. Heat the oven to 450°F.
+2. Warm the stock in a medium saucepan with the saffron if you’re using it.
+3. Put the tomatoes in a bowl, sprinkle with salt and pepper, and drizzle them with 1 tablespoon of the olive oil.
+4. Toss gently to coat.
+5. Put the remaining oil in a large ovenproof skillet over medium-high heat.
+6. Add the onion and garlic, sprinkle with salt and pepper, and cook, stirring occasionally, until the onion is soft, 3 to 5 minutes.
+7. Stir in the tomato paste and paprika and cook for a minute more.
+8. Add the rice and cook, stirring occasionally, until it’s shiny, another minute or 2.
+
+Recommendation 3: Beets Don't Kale My Vibe Salad
+Score: 0.663
+Matched core ingredients: chicken, onion, rice
+Optional/missing core ingredients: cheese
+Ignored pantry staples: oil, pepper, salt
+Original ingredients text:
+['2 red beets, peeled and cut into 1/2-inch cubes', '1 small red onion, diced into 1/2-inch cubes', '3 tablespoons balsamic vinegar', '2 tablespoons extra-virgin olive oil', '1 tablespoon agave nectar', 'Salt and cracked pepper to taste', '6-8 cups chopped kale', '2-3 cups cooked wild rice, kept warm', '2-3 grilled chicken breasts, diced and kept warm', 'Roasted beets (above)', 'Balsamic vinaigrette', '4 oz good-quality goat cheese, crumbled', '1/2 cup raw or roasted chopped pecans']
+Steps:
+1. Preheat the broiler.
+2. In a medium bowl, combine all ingredients and toss to coat well.
+3. Place everything on a rimmed baking sheet lined with aluminum foil and broil until the beets are well browned and the onions are caramelized, 7–8 minutes.
+4. Keep a close eye on the cooking, because all broilers are different.
+5. Once the beets have browned, carefully cover them with another sheet of foil and continue to broil for 5–7 more minutes, or until they have softened slightly.
+6. Remove from the oven and allow them to cool to room temperature. (This step can be done ahead of time.).
+7. Start by combining the kale, rice, chicken, and beets in a large salad bowl.
+8. Drizzle in the desired amount of vinaigrette, and toss well to coat all of the kale with dressing.
+
+Recommendation 4: Spicy Grilled Chicken with Crunchy Fennel Salad
+Score: 0.645
+Matched core ingredients: chicken, onion, rice, tomato
+Optional/missing core ingredients: garlic, lemon
+Ignored pantry staples: oil, salt
+Original ingredients text:
+['1 1/2 lb. skinless, boneless chicken thighs', 'Kosher salt', '2 garlic cloves', '3 oil-packed anchovy fillets (optional)', '1 red chile (such as Fresno or Holland), seeds removed, coarsely chopped', '2 Tbsp. tomato paste', '2 tsp. finely chopped oregano', '5 Tbsp. extra-virgin olive oil, divided, plus more for grilling', '2 lemons, halved', '2 medium fennel bulbs, tough outer layers removed, halved lengthwise, thinly sliced crosswise', '1 small white onion, very thinly sliced into rounds', '2 Tbsp. unseasoned rice vinegar', '1 Tbsp. toasted white and/or black sesame seeds']
+Steps:
+1. Pat chicken dry and season with salt.
+2. Set aside on a plate.
+3. Smash garlic under the flat side of a chef’s knife on your cutting board.
+4. Add anchovies, if using, chile, and a couple of pinches of salt and continue smashing with the side of your knife until a paste forms. (You can also do this with a mortar and pestle.) Transfer paste to a large bowl and stir in tomato paste, oregano, and 3 Tbsp. oil.
+5. Add chicken and toss to coat.
+6. Let sit at room temperature 1 hour.
+7. Meanwhile, prepare a grill for medium heat.
+8. Clean and oil grate.
+
+Recommendation 5: Chicken Soup
+Score: 0.645
+Matched core ingredients: chicken, egg, onion, rice
+Optional/missing core ingredients: carrot, noodle
+Ignored pantry staples: pepper, salt
+Original ingredients text:
+['1 pound chicken parts', '2 stalks celery, including leafy tops, cut into 3-inch pieces', '1 whole chicken, thoroughly rinsed', 'Salt to rub inside chicken', '1 large whole onion, unpeeled (find one with a firm, golden-brown peel)', '1 large whole carrot, peeled', '1 medium whole parsnip, peeled', '2 teaspoons salt', '1/4 teaspoon pepper', '1 bunch of dill, cleaned and tied with a string', 'Optional additions: Cooked egg noodles, rice, kasha, or matzo balls']
+Steps:
+1. Pour 12 cups of cold water into a large stockpot, and throw in the chicken parts and celery.
+2. Bring to a boil.
+3. While water is heating, rub the inside of the whole chicken with salt.
+4. Add the chicken to the pot, cover, reduce heat, and simmer for 30 minutes.
+5. Test chicken with a fork to see if it's tender and fully cooked; then remove it from the pot, and set aside on a large platter.
+6. Leave chicken parts in the pot.
+7. Add onion, carrot, parsnip, salt, and pepper.
+8. Let soup simmer for 1 hour and 15 minutes.

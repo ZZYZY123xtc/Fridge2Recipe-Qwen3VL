@@ -1,0 +1,32 @@
+{
+  "label": "Base Qwen3-VL-8B",
+  "model_path": "/home/ma-user/work/Fridge2Recipe/MindSpeed-MM/model_from_hf/Qwen3-VL-8B-Instruct",
+  "raw_output": "{\n  \"ingredients\": [\n    {\"name\": \"broccoli\", \"category\": \"vegetable\"},\n    {\"name\": \"cauliflower\", \"category\": \"vegetable\"},\n    {\"name\": \"bell pepper\", \"category\": \"vegetable\"},\n    {\"name\": \"bok choy\", \"category\": \"vegetable\"},\n    {\"name\": \"meat\", \"category\": \"meat\"}\n  ],\n  \"uncertain_items\": []\n}",
+  "parsed": {
+    "ingredients": [
+      {
+        "name": "broccoli",
+        "category": "vegetable"
+      },
+      {
+        "name": "cauliflower",
+        "category": "vegetable"
+      },
+      {
+        "name": "bell pepper",
+        "category": "vegetable"
+      },
+      {
+        "name": "bok choy",
+        "category": "vegetable"
+      },
+      {
+        "name": "meat",
+        "category": "meat"
+      }
+    ],
+    "uncertain_items": []
+  },
+  "load_time_sec": 7.6,
+  "inference_time_sec": 8.14
+}

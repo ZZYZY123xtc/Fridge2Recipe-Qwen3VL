@@ -1,0 +1,47 @@
+请将下面的英文菜谱推荐结果翻译成自然、清晰、适合中文用户阅读的中文。
+
+要求：
+1. 保留原有结构，不要新增不存在的菜谱或步骤。
+2. 菜谱标题翻译成中文。
+3. 食材名翻译成中文。
+4. 制作步骤翻译成中文。
+5. 推荐理由翻译成中文。
+6. 不要自由发挥，不要添加数据库中没有的信息。
+7. 如果英文中有少量无法确定的专有名词，可以保留英文并在括号中简单解释。
+
+英文推荐结果如下：
+Detected ingredients: chicken, egg, onion, rice, tomato
+Recommendation mode: strict
+
+Recommendation 1: Oyster Ices
+Score: 0.9067
+Matched ingredients: onion, rice
+Reason: This recipe has a relatively high ingredient match and is ranked with simple steps, health score, and nutrition balance.
+Original ingredients text:
+['1/3 cup Tabasco sauce', "1 1/2 tablespoons Simple Syrup (See cooks' note)", '1/3 cup prepared horseradish', '1/4 cup champagne vinegar', "2 tablespoons Simple Syrup (See cooks' note)", '1/2 medium red onion (1 cup sliced)', '1/2 cup rice wine vinegar', "1/3 cup Simple Syrup (See cooks' note)"]
+Steps:
+1. Pour Tabasco, simple syrup, and 1/2 cup water into a blender and blend until smooth. Pour into a 2 cup container and freeze overnight. A shallow container will flake more easily. Once frozen, flake with a fork and serve alongside raw oysters. Makes 1 cup.
+2. Place horseradish, vinegar, simple syrup, and 1/2 cup water into a blender and blend until smooth. Strain liquid into a 2 cup container and freeze overnight. A shallow container will flake more easily. Once frozen, flake with a fork and serve alongside raw oysters. Makes 1 cup.
+3. Peel, halve, and very thinly slice red onion. Place in a 1 quart heat-proof container. In a medium pot over medium-high heat, combine vinegar, sugar and 1 cup water. Bring to boil, stir to dissolve sugar, and pour over onion slices. Let stand at room temp until cool. Refrigerate until thoroughly chilled, 10 minutes. Strain liquid into a 2 cup container and freeze overnight. A shallow container will flake more easily. Reserve pickled red onion for another use. Once frozen, flake with a fork and serve alongside raw oysters. Makes 1 1/2 cups.
+
+Recommendation 2: Big-Batch Hard-Boiled Eggs
+Score: 0.8433
+Matched ingredients: egg
+Reason: This recipe has a relatively high ingredient match and is ranked with simple steps, health score, and nutrition balance.
+Original ingredients text:
+['24 large eggs']
+Steps:
+1. Fill a large pot with 1" water and fit a steamer basket into pot. Cover and bring to a boil over high heat. Carefully place eggs in steamer basket. Cover with a tight-fitting lid and steam 12 minutes.
+2. Using tongs, immediately transfer eggs to a large bowl filled with ice water to stop cooking. Let sit until cool enough to handle, about 10 minutes. Peel.
+3. Do Ahead: Eggs can be steamed and peeled 1 week ahead. Store in an airtight container and chill.
+
+Recommendation 3: No-Cook Barbecue Sauce
+Score: 0.8433
+Matched ingredients: tomato
+Reason: This recipe has a relatively high ingredient match and is ranked with simple steps, health score, and nutrition balance.
+Original ingredients text:
+['1 1/4 cups tomato sauce', '2 tablespoons maple syrup', '1 tablespoon molasses (optional)', '1 to 2 tablespoons reduced-sodium natural soy sauce, or to taste', '1 teaspoon sweet or smoked paprika', '1 to 2 teaspoons good-quality chili powder, or to taste', '1 teaspoon dried oregano or basil']
+Steps:
+1. Combine all ingredients in a mixing bowl and mix well.
+2. If time allows, cover and let stand at room temperature for an hour or so to allow the flavors to combine more fully.
+3. If you need to use it right away, go ahead—it will still be quite good.

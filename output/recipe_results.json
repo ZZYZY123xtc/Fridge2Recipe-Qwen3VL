@@ -1,0 +1,86 @@
+{
+  "input_ingredients_raw": "tomato,egg,rice,onion,chicken",
+  "user_ingredients": [
+    "chicken",
+    "egg",
+    "onion",
+    "rice",
+    "tomato"
+  ],
+  "unknown_ingredients": [],
+  "mode": "strict",
+  "top_k": 3,
+  "recommendations": [
+    {
+      "recipe_rowid": 4449,
+      "title": "Oyster Ices",
+      "required_ingredients": [
+        "onion",
+        "rice"
+      ],
+      "matched_ingredients": [
+        "onion",
+        "rice"
+      ],
+      "missing_ingredients": [],
+      "ingredient_match_score": 1.0,
+      "simple_score": 1.0,
+      "health_score": 0.7,
+      "balance_score": 0.6667,
+      "total_score": 0.9067,
+      "step_count": 3,
+      "ingredients_text": "['1/3 cup Tabasco sauce', \"1 1/2 tablespoons Simple Syrup (See cooks' note)\", '1/3 cup prepared horseradish', '1/4 cup champagne vinegar', \"2 tablespoons Simple Syrup (See cooks' note)\", '1/2 medium red onion (1 cup sliced)', '1/2 cup rice wine vinegar', \"1/3 cup Simple Syrup (See cooks' note)\"]",
+      "steps": [
+        "Pour Tabasco, simple syrup, and 1/2 cup water into a blender and blend until smooth. Pour into a 2 cup container and freeze overnight. A shallow container will flake more easily. Once frozen, flake with a fork and serve alongside raw oysters. Makes 1 cup.",
+        "Place horseradish, vinegar, simple syrup, and 1/2 cup water into a blender and blend until smooth. Strain liquid into a 2 cup container and freeze overnight. A shallow container will flake more easily. Once frozen, flake with a fork and serve alongside raw oysters. Makes 1 cup.",
+        "Peel, halve, and very thinly slice red onion. Place in a 1 quart heat-proof container. In a medium pot over medium-high heat, combine vinegar, sugar and 1 cup water. Bring to boil, stir to dissolve sugar, and pour over onion slices. Let stand at room temp until cool. Refrigerate until thoroughly chilled, 10 minutes. Strain liquid into a 2 cup container and freeze overnight. A shallow container will flake more easily. Reserve pickled red onion for another use. Once frozen, flake with a fork and serve alongside raw oysters. Makes 1 1/2 cups."
+      ]
+    },
+    {
+      "recipe_rowid": 768,
+      "title": "Big-Batch Hard-Boiled Eggs",
+      "required_ingredients": [
+        "egg"
+      ],
+      "matched_ingredients": [
+        "egg"
+      ],
+      "missing_ingredients": [],
+      "ingredient_match_score": 1.0,
+      "simple_score": 1.0,
+      "health_score": 0.55,
+      "balance_score": 0.3333,
+      "total_score": 0.8433,
+      "step_count": 3,
+      "ingredients_text": "['24 large eggs']",
+      "steps": [
+        "Fill a large pot with 1\" water and fit a steamer basket into pot. Cover and bring to a boil over high heat. Carefully place eggs in steamer basket. Cover with a tight-fitting lid and steam 12 minutes.",
+        "Using tongs, immediately transfer eggs to a large bowl filled with ice water to stop cooking. Let sit until cool enough to handle, about 10 minutes. Peel.",
+        "Do Ahead: Eggs can be steamed and peeled 1 week ahead. Store in an airtight container and chill."
+      ]
+    },
+    {
+      "recipe_rowid": 1885,
+      "title": "No-Cook Barbecue Sauce",
+      "required_ingredients": [
+        "tomato"
+      ],
+      "matched_ingredients": [
+        "tomato"
+      ],
+      "missing_ingredients": [],
+      "ingredient_match_score": 1.0,
+      "simple_score": 1.0,
+      "health_score": 0.55,
+      "balance_score": 0.3333,
+      "total_score": 0.8433,
+      "step_count": 3,
+      "ingredients_text": "['1 1/4 cups tomato sauce', '2 tablespoons maple syrup', '1 tablespoon molasses (optional)', '1 to 2 tablespoons reduced-sodium natural soy sauce, or to taste', '1 teaspoon sweet or smoked paprika', '1 to 2 teaspoons good-quality chili powder, or to taste', '1 teaspoon dried oregano or basil']",
+      "steps": [
+        "Combine all ingredients in a mixing bowl and mix well.",
+        "If time allows, cover and let stand at room temperature for an hour or so to allow the flavors to combine more fully.",
+        "If you need to use it right away, go ahead—it will still be quite good."
+      ]
+    }
+  ]
+}

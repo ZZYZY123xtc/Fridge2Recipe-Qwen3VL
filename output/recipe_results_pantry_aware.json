@@ -1,0 +1,243 @@
+{
+  "input_ingredients_raw": "tomato,egg,rice,onion,chicken",
+  "user_ingredients": [
+    "chicken",
+    "egg",
+    "onion",
+    "rice",
+    "tomato"
+  ],
+  "unknown_ingredients": [],
+  "mode": "pantry-aware",
+  "pantry_staples_are_assumed_available": [
+    "baking powder",
+    "baking soda",
+    "basil",
+    "chili",
+    "chili powder",
+    "cinnamon",
+    "cumin",
+    "garlic powder",
+    "oil",
+    "onion powder",
+    "oregano",
+    "paprika",
+    "pepper",
+    "salt",
+    "sauce",
+    "soy sauce",
+    "spice",
+    "spices",
+    "sugar",
+    "vinegar",
+    "water"
+  ],
+  "top_k": 5,
+  "recommendations": [
+    {
+      "recipe_id": 4964,
+      "title": "Millet-Scallion Pancakes",
+      "required_core_ingredients": [
+        "egg",
+        "onion",
+        "rice"
+      ],
+      "matched_ingredients": [
+        "egg",
+        "onion",
+        "rice"
+      ],
+      "missing_core_ingredients": [],
+      "ignored_pantry_staples": [
+        "oil",
+        "salt",
+        "sugar"
+      ],
+      "coverage_score": 0.6,
+      "specificity_score": 1.0,
+      "balance_score": 1.0,
+      "simple_score": 0.6,
+      "total_score": 0.78,
+      "step_count": 10,
+      "ingredients_text": "['3/4 cup millet', '1 1/2 teaspoon kosher salt, plus more', '1/3 cup reduced-sodium soy sauce', '3 tablespoons unseasoned rice vinegar', '2 teaspoons sugar', '2 teaspoons toasted sesame seeds', '1 teaspoon Sriracha', '8 scallions, thinly sliced, divided, plus more for serving', '2 large eggs', '6 tablespoons buttermilk', '3 tablespoons cornstarch', '1 tablespoon toasted sesame oil', '6 tablespoons vegetable oil']",
+      "steps": [
+        "Cook millet in a large saucepan of boiling salted water, stirring occasionally, until tender, 15–20 minutes; drain, shaking off as much water as possible.",
+        "Spread out on a rimmed baking sheet and let cool.",
+        "Meanwhile, whisk soy sauce, vinegar, sugar, sesame seeds, Sriracha, and 1/4 of scallions in a small bowl; set sauce aside.",
+        "Whisk eggs, buttermilk, cornstarch, sesame oil, and 1 1/2 teaspoon salt in a medium bowl.",
+        "Fold in millet and 3/4 of scallions.",
+        "Working in 3 batches, heat 2 tablespoons vegetable oil in a large nonstick skillet or well-seasoned cast-iron pan over medium-high heat.",
+        "Add heaping spoonfuls of millet batter to skillet, press to 1/4\" thickness, and cook until golden brown, about 3 minutes per side; transfer to a paper towel–lined plate.",
+        "Sprinkle pancakes with more scallions and serve with reserved sauce."
+      ]
+    },
+    {
+      "recipe_id": 1481,
+      "title": "Paella with Tomatoes and Eggs",
+      "required_core_ingredients": [
+        "egg",
+        "garlic",
+        "onion",
+        "rice",
+        "tomato"
+      ],
+      "matched_ingredients": [
+        "egg",
+        "onion",
+        "rice",
+        "tomato"
+      ],
+      "missing_core_ingredients": [
+        "garlic"
+      ],
+      "ignored_pantry_staples": [
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.8,
+      "specificity_score": 0.8,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.735,
+      "step_count": 26,
+      "ingredients_text": "['3 1/2 cups vegetable stock or water, plus more if needed', 'Large pinch saffron threads (optional)', '1 pound fresh tomatoes, cored, cut into thick wedges, and seeded', 'Salt and pepper', '4 tablespoons olive oil', '1 onion, chopped', '1 tablespoon minced garlic', '1 tablespoon tomato paste', '2 teaspoons smoked or other paprika', '2 cups Spanish or other short-grain white rice or parcooked short-grain brown rice', '4–6 eggs', 'Chopped fresh parsley for garnish']",
+      "steps": [
+        "Heat the oven to 450°F.",
+        "Warm the stock in a medium saucepan with the saffron if you’re using it.",
+        "Put the tomatoes in a bowl, sprinkle with salt and pepper, and drizzle them with 1 tablespoon of the olive oil.",
+        "Toss gently to coat.",
+        "Put the remaining oil in a large ovenproof skillet over medium-high heat.",
+        "Add the onion and garlic, sprinkle with salt and pepper, and cook, stirring occasionally, until the onion is soft, 3 to 5 minutes.",
+        "Stir in the tomato paste and paprika and cook for a minute more.",
+        "Add the rice and cook, stirring occasionally, until it’s shiny, another minute or 2."
+      ]
+    },
+    {
+      "recipe_id": 3811,
+      "title": "Beets Don't Kale My Vibe Salad",
+      "required_core_ingredients": [
+        "cheese",
+        "chicken",
+        "onion",
+        "rice"
+      ],
+      "matched_ingredients": [
+        "chicken",
+        "onion",
+        "rice"
+      ],
+      "missing_core_ingredients": [
+        "cheese"
+      ],
+      "ignored_pantry_staples": [
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.6,
+      "specificity_score": 0.75,
+      "balance_score": 1.0,
+      "simple_score": 0.68,
+      "total_score": 0.663,
+      "step_count": 9,
+      "ingredients_text": "['2 red beets, peeled and cut into 1/2-inch cubes', '1 small red onion, diced into 1/2-inch cubes', '3 tablespoons balsamic vinegar', '2 tablespoons extra-virgin olive oil', '1 tablespoon agave nectar', 'Salt and cracked pepper to taste', '6-8 cups chopped kale', '2-3 cups cooked wild rice, kept warm', '2-3 grilled chicken breasts, diced and kept warm', 'Roasted beets (above)', 'Balsamic vinaigrette', '4 oz good-quality goat cheese, crumbled', '1/2 cup raw or roasted chopped pecans']",
+      "steps": [
+        "Preheat the broiler.",
+        "In a medium bowl, combine all ingredients and toss to coat well.",
+        "Place everything on a rimmed baking sheet lined with aluminum foil and broil until the beets are well browned and the onions are caramelized, 7–8 minutes.",
+        "Keep a close eye on the cooking, because all broilers are different.",
+        "Once the beets have browned, carefully cover them with another sheet of foil and continue to broil for 5–7 more minutes, or until they have softened slightly.",
+        "Remove from the oven and allow them to cool to room temperature. (This step can be done ahead of time.).",
+        "Start by combining the kale, rice, chicken, and beets in a large salad bowl.",
+        "Drizzle in the desired amount of vinaigrette, and toss well to coat all of the kale with dressing."
+      ]
+    },
+    {
+      "recipe_id": 1159,
+      "title": "Spicy Grilled Chicken with Crunchy Fennel Salad",
+      "required_core_ingredients": [
+        "chicken",
+        "garlic",
+        "lemon",
+        "onion",
+        "rice",
+        "tomato"
+      ],
+      "matched_ingredients": [
+        "chicken",
+        "onion",
+        "rice",
+        "tomato"
+      ],
+      "missing_core_ingredients": [
+        "garlic",
+        "lemon"
+      ],
+      "ignored_pantry_staples": [
+        "oil",
+        "salt"
+      ],
+      "coverage_score": 0.8,
+      "specificity_score": 0.6667,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.645,
+      "step_count": 15,
+      "ingredients_text": "['1 1/2 lb. skinless, boneless chicken thighs', 'Kosher salt', '2 garlic cloves', '3 oil-packed anchovy fillets (optional)', '1 red chile (such as Fresno or Holland), seeds removed, coarsely chopped', '2 Tbsp. tomato paste', '2 tsp. finely chopped oregano', '5 Tbsp. extra-virgin olive oil, divided, plus more for grilling', '2 lemons, halved', '2 medium fennel bulbs, tough outer layers removed, halved lengthwise, thinly sliced crosswise', '1 small white onion, very thinly sliced into rounds', '2 Tbsp. unseasoned rice vinegar', '1 Tbsp. toasted white and/or black sesame seeds']",
+      "steps": [
+        "Pat chicken dry and season with salt.",
+        "Set aside on a plate.",
+        "Smash garlic under the flat side of a chef’s knife on your cutting board.",
+        "Add anchovies, if using, chile, and a couple of pinches of salt and continue smashing with the side of your knife until a paste forms. (You can also do this with a mortar and pestle.) Transfer paste to a large bowl and stir in tomato paste, oregano, and 3 Tbsp. oil.",
+        "Add chicken and toss to coat.",
+        "Let sit at room temperature 1 hour.",
+        "Meanwhile, prepare a grill for medium heat.",
+        "Clean and oil grate."
+      ]
+    },
+    {
+      "recipe_id": 4398,
+      "title": "Chicken Soup",
+      "required_core_ingredients": [
+        "carrot",
+        "chicken",
+        "egg",
+        "noodle",
+        "onion",
+        "rice"
+      ],
+      "matched_ingredients": [
+        "chicken",
+        "egg",
+        "onion",
+        "rice"
+      ],
+      "missing_core_ingredients": [
+        "carrot",
+        "noodle"
+      ],
+      "ignored_pantry_staples": [
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.8,
+      "specificity_score": 0.6667,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.645,
+      "step_count": 16,
+      "ingredients_text": "['1 pound chicken parts', '2 stalks celery, including leafy tops, cut into 3-inch pieces', '1 whole chicken, thoroughly rinsed', 'Salt to rub inside chicken', '1 large whole onion, unpeeled (find one with a firm, golden-brown peel)', '1 large whole carrot, peeled', '1 medium whole parsnip, peeled', '2 teaspoons salt', '1/4 teaspoon pepper', '1 bunch of dill, cleaned and tied with a string', 'Optional additions: Cooked egg noodles, rice, kasha, or matzo balls']",
+      "steps": [
+        "Pour 12 cups of cold water into a large stockpot, and throw in the chicken parts and celery.",
+        "Bring to a boil.",
+        "While water is heating, rub the inside of the whole chicken with salt.",
+        "Add the chicken to the pot, cover, reduce heat, and simmer for 30 minutes.",
+        "Test chicken with a fork to see if it's tender and fully cooked; then remove it from the pot, and set aside on a large platter.",
+        "Leave chicken parts in the pot.",
+        "Add onion, carrot, parsnip, salt, and pepper.",
+        "Let soup simmer for 1 hour and 15 minutes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "train": {
+    "samples": 1000,
+    "images_seen": 1099,
+    "unmapped_unique": 31
+  },
+  "valid": {
+    "samples": 200,
+    "images_seen": 228,
+    "unmapped_unique": 17
+  },
+  "test": {
+    "samples": 200,
+    "images_seen": 237,
+    "unmapped_unique": 18
+  }
+}

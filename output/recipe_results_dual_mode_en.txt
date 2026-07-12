@@ -1,0 +1,171 @@
+Detected photo ingredients: chicken, egg, onion, tomato
+Mode: dual-output
+Section A: Strict best matches use only detected photo ingredients plus common seasonings/aromatics.
+Section B: Recommended matches may additionally assume room-temperature staples such as rice, noodles, pasta, flour and bread.
+
+================================================================================
+A. Strict Best Matches
+================================================================================
+Recommendation 1: Chicken Bolognese with Crispy Oregano
+Score: 0.7966
+Matched photo ingredients: chicken, onion, tomato
+Ignored seasonings/aromatics: garlic, oil, pepper, salt
+Original ingredients text:
+['2 tablespoons extra-virgin olive oil', '1 cup oregano leaves', '1 yellow onion, finely chopped', '3 cloves garlic, crushed', '1 tablespoon chopped tarragon', '1 pound ground chicken', '1 cup dry white wine', '2 (14-ounce) cans chopped tomatoes', 'Sea salt and cracked black pepper', '1 pound pappardelle', 'Finely grated pecorino, to serve']
+Steps:
+1. Heat the oil in a large non-stick frying pan over medium heat.
+2. Add the oregano and cook for 1–2 minutes or until crispy.
+3. Remove with a slotted spoon and set aside.
+4. Add the onion, garlic and tarragon to the pan and cook, stirring, for 3–4 minutes or until softened.
+5. Add the ground chicken and cook, breaking up any lumps with a wooden spoon, for 5–7 minutes or until golden.
+6. Add the wine, tomatoes, salt and pepper and cook for 5–7 minutes or until reduced.
+7. Cook the pasta in a large pot of boiling salted water for 8–10 minutes or until al dente.
+8. Drain, add to the sauce and toss to combine.
+
+Recommendation 2: Mole Coloradito
+Score: 0.757
+Matched photo ingredients: chicken, onion, tomato
+Ignored seasonings/aromatics: cinnamon, garlic, oil, salt, sugar
+Original ingredients text:
+['4 plum tomatoes, hulled', '3 tomatillos, husks removed, rinsed', '1/2 large white onion, halved', '1 head of garlic', '8 ancho chiles, ribs and seeds removed', '6 guajillo chiles, ribs and seeds removed', '1/4 cup raisins', '1/2 cup sesame seeds', '1/2 Ceylon cinnamon stick or 3/4 teaspoon ground cinnamon', '2 allspice berries', '2 whole cloves', '1 teaspoon cumin seeds', '2 tablespoons vegetable oil', '4 cups low-sodium chicken broth', 'Kosher salt', '2 ounces bittersweet chocolate, chopped', '2 tablespoons breadcrumbs', '1 tablespoon grated piloncillo (unrefined whole cane sugar) or dark brown sugar', 'A spice mill']
+Steps:
+1. Place racks in upper and lower thirds of oven; preheat to 450°F.
+2. Roast tomatoes, tomatillos, onion, and garlic on a rimmed baking sheet on upper rack until softened and browned in spots (vegetables should still hold their shape), 25–35 minutes.
+3. Let cool slightly.
+4. Cut the top off the garlic, exposing the cloves inside.
+5. Squeeze out roasted garlic cloves into a blender.
+6. Transfer remaining vegetables to blender and purée until smooth.
+7. Scrape into a medium bowl.
+8. While the vegetables are roasting, toast ancho and guajillo chiles on a clean rimmed baking sheet on lower rack until guajillo chiles are slightly darker in spots, about 4 minutes.
+
+Recommendation 3: Pan Bagnat Sandwich with Tuna, Anchovies, and Parsley
+Score: 0.757
+Matched photo ingredients: egg, onion, tomato
+Ignored seasonings/aromatics: garlic, oil, pepper, salt
+Original ingredients text:
+['1 crusty baguette, ends trimmed off', 'Olive oil (for drizzling)', '1 garlic clove, smashed', '4 jarred anchovy fillets', '1/4 cup thinly sliced onion', '1 tablespoon red wine vinegar', '1/4 teaspoon salt, plus more', '1/4 teaspoon freshly ground black pepper, plus more', '1 (6-ounce) jar tuna fillets in olive oil, drained, flaked', '1/4 cup fresh parsley leaves', '2 hard-boiled eggs, peeled, sliced', '2 tablespoons pitted and halved Nicoise olives', '1 medium ripe tomato, cored, thinly sliced']
+Steps:
+1. Cut baguette in half crosswise with a serrated knife, then split each half lengthwise.
+2. Drizzle cut sides of bread with oil and rub with garlic.
+3. Arrange 2 anchovies on top half of each baguette.
+4. Toss onion and vinegar in a medium bowl and season with 1/4 tsp. each salt and pepper.
+5. Let stand 5 minutes.
+6. Add tuna and parsley and toss gently to combine.
+7. Taste and adjust seasoning.
+8. Pile tuna mixture on bottom half of each baguette.
+
+Recommendation 4: Slow-Cooker Shredded Chicken
+Score: 0.7204
+Matched photo ingredients: chicken, onion
+Ignored seasonings/aromatics: garlic, pepper, salt
+Original ingredients text:
+['4 pounds boneless, skinless chicken thighs', '2 medium onions, peeled, halved with root intact', '1 head of garlic, unpeeled, rinsed, halved crosswise', '2 bay leaves', '4 cups low-sodium chicken broth', '1 tablespoon (or more) kosher salt', '1 teaspoon (or more) freshly ground black pepper']
+Steps:
+1. Mix chicken, onions, garlic, bay leaves, broth, salt, and pepper in a slow cooker.
+2. Cover and cook until chicken shreds easily when pierced with a fork, about 4 hours on high or 6 hours on low.
+3. Remove chicken from liquid and shred with a fork; taste and season with salt and pepper, if needed.
+4. Strain stock through a fine-mesh sieve into a medium bowl; discard vegetables.
+5. Store chicken and broth together or separately.
+6. Chicken can be made 3 days ahead; cover and chill either in broth or separately, or freeze either together or separately up to 6 months.
+
+Recommendation 5: Caramelized Chipotle Chicken
+Score: 0.7108
+Matched photo ingredients: chicken, onion
+Ignored seasonings/aromatics: cinnamon, garlic, oil, sugar
+Original ingredients text:
+['1/4 cup extra-virgin olive oil', '8 large garlic cloves, thinly sliced (about 1/2 cup)', '2 medium onions, chopped (about 2 cups)', '1 cup ketchup', '2 tablespoons Dijon mustard', '2 tablespoons packed dark brown sugar', '1/4 cup chopped canned chipotle chiles in adobo (from a 7-ounce can)', '1 tablespoon Worcestershire sauce', '2 tablespoons cider vinegar', '1/2 teaspoon cinnamon', '2 whole chickens (about 3 1/2 pounds each), each cut into 8 pieces']
+Steps:
+1. Heat oil in a 12-inch heavy skillet over medium-high heat until it shimmers.
+2. Cook garlic, stirring constantly, until golden, then transfer with a slotted spoon to a plate.
+3. Reduce heat to medium and cook onions, stirring occasionally, until golden-brown, about 15 minutes.
+4. Add garlic and remaining ingredients, except chicken, to skillet with 1 teaspoon salt and 1/2 teaspoon pepper and simmer, stirring occasionally, until sauce is slightly thickened, about 25 minutes.
+5. Preheat oven to 450°F with rack in middle.
+6. Coat chicken with half of sauce, then roast, skin side up, in a 17-by 11-inch heavy 4-sided sheet pan 25 minutes.
+7. Remove from oven and brush with remaining sauce, then continue roasting until chicken is cooked through and well browned in spots, 20 to 25 minutes more.
+
+================================================================================
+B. Recommended Matches With Room-Temperature Pantry Staples
+================================================================================
+Recommendation 1: Paella with Tomatoes and Eggs
+Score: 0.777
+Matched photo ingredients: egg, onion, tomato
+Assumed room-temperature staples: rice
+Ignored seasonings/aromatics: garlic, oil, pepper, salt
+Original ingredients text:
+['3 1/2 cups vegetable stock or water, plus more if needed', 'Large pinch saffron threads (optional)', '1 pound fresh tomatoes, cored, cut into thick wedges, and seeded', 'Salt and pepper', '4 tablespoons olive oil', '1 onion, chopped', '1 tablespoon minced garlic', '1 tablespoon tomato paste', '2 teaspoons smoked or other paprika', '2 cups Spanish or other short-grain white rice or parcooked short-grain brown rice', '4–6 eggs', 'Chopped fresh parsley for garnish']
+Steps:
+1. Heat the oven to 450°F.
+2. Warm the stock in a medium saucepan with the saffron if you’re using it.
+3. Put the tomatoes in a bowl, sprinkle with salt and pepper, and drizzle them with 1 tablespoon of the olive oil.
+4. Toss gently to coat.
+5. Put the remaining oil in a large ovenproof skillet over medium-high heat.
+6. Add the onion and garlic, sprinkle with salt and pepper, and cook, stirring occasionally, until the onion is soft, 3 to 5 minutes.
+7. Stir in the tomato paste and paprika and cook for a minute more.
+8. Add the rice and cook, stirring occasionally, until it’s shiny, another minute or 2.
+
+Recommendation 2: Crispy Chicken Cutlets with Cherry Tomato Panzanella
+Score: 0.777
+Matched photo ingredients: chicken, onion, tomato
+Assumed room-temperature staples: bread
+Ignored seasonings/aromatics: oil, pepper, salt, sugar
+Original ingredients text:
+['1/4 small onion, thinly sliced', '3 tablespoons distilled white vinegar, divided', 'Kosher salt, freshly ground pepper', '6 tablespoons olive oil, divided', '1 cup torn country-style bread, (from about 1/4 small loaf)', '2 skin-on, bone-in chicken breasts', '2 tablespoons vegetable oil', '1 pound cherry tomatoes', 'Pinch of sugar', '3/4 cup parsley leaves with tender stems']
+Steps:
+1. Combine onion and 2 tablespoons vinegar in a small bowl.
+2. Season with salt and pepper; set aside.
+3. Heat 2 tablespoons olive oil in a large skillet over medium-high.
+4. Add bread; season with salt and pepper.
+5. Cook, tossing, until golden brown, 5–8 minutes.
+6. Transfer to a medium bowl.
+7. Wipe out skillet.
+8. Using a thin, sharp knife, cut bones and cartilage from chicken breasts.
+
+Recommendation 3: Skillet Chicken Pot Pie with Butternut Squash
+Score: 0.777
+Matched photo ingredients: chicken, egg, onion
+Assumed room-temperature staples: flour
+Ignored seasonings/aromatics: garlic, oil, pepper, salt
+Original ingredients text:
+['1/4 cup olive oil', '1 cup frozen white pearl onions, thawed', '4 garlic cloves, finely chopped', '1 tablespoon chopped fresh sage', '1 small bunch kale, center ribs and stems removed, leaves chopped', 'Kosher salt, freshly ground pepper', '1/4 cup all-purpose flour', '3 cups low-sodium chicken broth', '1/2 small butternut squash, peeled, cut into 1/2" pieces (about 1 1/2 cups)', '1/2 rotisserie chicken, meat torn into bite-size pieces (about 1 1/2 cups)', '1 sheet frozen puff pastry (such as Dufour or Pepperidge Farm), thawed', '1 large egg']
+Steps:
+1. Place a rack in upper third of oven; preheat to 425°F.
+2. Heat oil in an 8" cast-iron or other heavy ovenproof skillet over medium-high heat.
+3. Add onions; cook, stirring occasionally, until beginning to brown, about 4 minutes.
+4. Reduce heat to medium-low.
+5. Add garlic and sage to skillet and cook, stirring occasionally, until garlic begins to brown, about 2 minutes.
+6. Add kale and season with salt and pepper.
+7. Cook, tossing often, until wilted, about 4 minutes.
+8. Sprinkle flour over.
+
+Recommendation 4: Spicy Tomato–Tuna Noodle Skillet Casserole With Aioli
+Score: 0.765
+Matched photo ingredients: egg, onion, tomato
+Assumed room-temperature staples: noodle, pasta
+Ignored seasonings/aromatics: garlic, oil, pepper, salt
+Original ingredients text:
+['1 large egg yolk', '1 garlic clove, finely grated', '¼ tsp. kosher salt, plus more', '½ cup (or more) extra-virgin olive oil', '1 medium onion, cut into large pieces', '2 garlic cloves', '½ cup coarsely chopped roasted red peppers from a jar', '3 Tbsp. extra-virgin olive oil, plus more for drizzling', '12 oz. rigatoni, mezzi rigatoni, ditali, or other short or medium-length straight tube pasta', '2 (5–6-oz.) cans or jars oil-packed tuna', '1 oil-packed anchovy fillet, coarsely chopped', '1 tsp. kosher salt, divided', 'Freshly ground black pepper', '2 Tbsp. double-concentrated or regular tomato paste', '1 (14.5-oz.) can crushed tomatoes or whole peeled tomatoes with their juices, crushed', '1 tsp. ground turmeric', '¼ tsp. crushed red pepper flakes', 'Coarsely chopped parsley (for serving; optional)']
+Steps:
+1. Whisk egg yolk, garlic, ¼ tsp. salt, and 2 tsp. water in a small bowl to combine.
+2. Place bowl on a kitchen towel so it won’t slide around as you whisk and gradually stream in oil, whisking constantly until thick and emulsified.
+3. Aioli should be thick but pourable; gradually whisk in more oil if needed.
+4. Taste and season with more salt if desired.
+5. Place rack in upper third of oven; preheat to 375°F.
+6. Pulse onion, garlic, and roasted red peppers in a food processor until finely chopped; set aside.
+7. Heat 3 Tbsp. olive oil in a 10” ovenproof skillet, preferably cast iron, over medium-low.
+8. Add pasta and cook, stirring often, until evenly coated in oil and lightly browned, about 5 minutes (depending on the size and shape of your pasta, you may need to work in batches).
+
+Recommendation 5: Instant Pot Butternut Squash Hash
+Score: 0.7012
+Matched photo ingredients: egg, onion
+Ignored seasonings/aromatics: garlic, oil, pepper, salt
+Original ingredients text:
+['1/2 cup 1/4-inch-cubed butternut squash', 'Kosher salt and freshly ground black pepper', '1 teaspoon olive oil', '1 onion, roughly chopped', '1 bell pepper, roughly chopped', '1/2 teaspoon paprika', '1/2 teaspoon chili powder', '5 rosemary needles, minced', '1 garlic clove, minced', '2 large eggs']
+Steps:
+1. In the Instant Pot, combine the butternut squash, a pinch each of salt and pepper, and the olive oil.
+2. Set to “sauté, medium heat” and cook until lightly browned, about 5 minutes, stirring often to avoid burning.
+3. Add the onion and bell pepper and sauté until softened, about 5 minutes.
+4. Add the paprika, chili powder, rosemary, and garlic and toss to combine.
+5. Hit “cancel.”.
+6. Make 2 wells in the hash and crack the eggs into the wells.
+7. Cover, choose the “egg” setting, and cook for 1 minute.
+8. Quick-release the pressure and serve.

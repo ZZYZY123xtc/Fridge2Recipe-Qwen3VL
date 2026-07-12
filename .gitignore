@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+venv/
+
+# Logs and caches
+logs/
+*.log
+tensorboard_logs/
+runs/
+wandb/
+.cache/
+cache/
+
+# Secrets
+.env
+.env.*
+.netrc
+.obsutilconfig
+*credentials*
+*access_key*
+*secret_key*
+*ak_sk*
+
+# Models and checkpoints
+models/
+ckpt/
+checkpoints/
+**/model_from_hf/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.om
+
+# Databases and raw data
+data/recipe_dataset/
+data/raw/
+data/downloads/
+*.db
+*.sqlite
+*.sqlite3
+
+# Release archives
+release/
+*.zip
+*.tar
+*.tar.gz

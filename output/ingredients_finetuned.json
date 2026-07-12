@@ -1,0 +1,37 @@
+{
+  "ingredients": [
+    {
+      "name": "broccoli",
+      "category": "vegetable"
+    },
+    {
+      "name": "carrot",
+      "category": "vegetable"
+    },
+    {
+      "name": "cauliflower",
+      "category": "vegetable"
+    },
+    {
+      "name": "cucumber",
+      "category": "vegetable"
+    },
+    {
+      "name": "garlic",
+      "category": "seasoning"
+    },
+    {
+      "name": "mushroom",
+      "category": "vegetable"
+    },
+    {
+      "name": "onion",
+      "category": "vegetable"
+    },
+    {
+      "name": "pork",
+      "category": "protein"
+    }
+  ],
+  "uncertain_items": []
+}

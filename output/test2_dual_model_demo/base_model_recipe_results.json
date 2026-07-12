@@ -1,0 +1,407 @@
+{
+  "input_ingredients_raw": "bell pepper,cheese,corn,mushroom,sausage,tomato",
+  "detected_photo_ingredients": [
+    "cheese",
+    "corn",
+    "mushroom",
+    "sausage",
+    "tomato"
+  ],
+  "mode": "dual-output: strict-best + pantry-recommended",
+  "seasonings_and_aromatics_assumed_available": [
+    "baking powder",
+    "baking soda",
+    "basil",
+    "chili",
+    "chili powder",
+    "cinnamon",
+    "cumin",
+    "garlic",
+    "garlic powder",
+    "ginger",
+    "oil",
+    "onion powder",
+    "oregano",
+    "paprika",
+    "pepper",
+    "salt",
+    "sauce",
+    "sesame oil",
+    "soy sauce",
+    "spice",
+    "spices",
+    "sugar",
+    "vinegar",
+    "water"
+  ],
+  "room_temperature_staples_assumed_available_in_recommended_mode": [
+    "bread",
+    "breadcrumbs",
+    "cereal",
+    "chickpea",
+    "chickpeas",
+    "cornmeal",
+    "flour",
+    "lentil",
+    "lentils",
+    "macaroni",
+    "noodle",
+    "noodles",
+    "oatmeal",
+    "oats",
+    "pasta",
+    "rice",
+    "spaghetti",
+    "starch"
+  ],
+  "top_k": 5,
+  "strict_best_matches": [
+    {
+      "recipe_id": 3445,
+      "title": "Corn and Jalapeño Chili Flatbread",
+      "required_recipe_ingredients": [
+        "cheese",
+        "corn"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "corn"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.4,
+      "specificity_score": 1.0,
+      "balance_score": 1.0,
+      "simple_score": 1.0,
+      "total_score": 0.748,
+      "step_count": 5,
+      "ingredients_text": "['1 (14-ounce) can creamed corn', '4 1/2 ounces grated haloumi', '4 1/2 ounces grated mozzarella', '1 tablespoon chopped pickled jalapeño peppers', '1 tablespoon finely grated lime zest', 'Sea salt and cracked black pepper', 'Cracked black pepper', '4–6 small pita breads, halved', 'Extra-virgin olive oil, for brushing']",
+      "steps": [
+        "Preheat a grill pan or grill over high heat.",
+        "Place the creamed corn, haloumi, mozzarella, jalapeños, lime zest, salt and pepper in a bowl and mix to combine.",
+        "Spoon the mixture into the pita halves and press to fill to the edges.",
+        "Brush the pitas with the oil and grill for 2–3 minutes on each side or until lightly charred and the cheese has melted.",
+        "Cut into wedges to serve."
+      ]
+    },
+    {
+      "recipe_id": 2693,
+      "title": "The Duckor Deluxe Wood-Fired Pizza",
+      "required_recipe_ingredients": [
+        "cheese",
+        "mushroom",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "mushroom",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.6,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.35,
+      "total_score": 0.694,
+      "step_count": 17,
+      "ingredients_text": "['1 (28-ounce) can whole peeled tomatoes (preferably San Marzano)', 'Cornmeal (for dusting)', '1 pound pizza dough, divided into 2 even balls', 'Kosher salt, freshly ground black pepper', '8 ounces fresh mozzarella, torn into bite-sized pieces, divided', '4 medium crimini or button mushrooms (about 2 ounces), thinly sliced, divided', '2 ounces thinly sliced cured meats, such as pepperoni, soppressata, and/or salami, divided', '1 shallot, thinly sliced into rings, divided', 'Honey, crushed red pepper flakes, and basil leaves (for serving)', 'A pizza-oven attachment for a charcoal grill, such as a KettlePizza; 2 medium-sized firewood logs; a pizza stone; a pizza peel']",
+      "steps": [
+        "Prepare a charcoal grill for high heat, stacking lit coals in the rear of the grill.",
+        "Add logs to charcoal.",
+        "Place pizza-oven attachment on grill; place pizza stone on grate.",
+        "Let grill reach 800°F, about 5 minutes.",
+        "Meanwhile, drain tomatoes in a colander.",
+        "Crush into small pieces with your hands, drain again, and transfer to a medium bowl.",
+        "Lightly dust pizza peel with cornmeal.",
+        "Working with 1 piece at a time, stretch dough, letting it hang off your fingertips and rotating quickly around the edge, until dough is about 10\" in diameter (it doesn't need to be a perfect circle)."
+      ]
+    },
+    {
+      "recipe_id": 1742,
+      "title": "Lamb, Goat Cheese, and Heirloom Tomato Salad",
+      "required_recipe_ingredients": [
+        "cheese",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [],
+      "coverage_score": 0.4,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 1.0,
+      "total_score": 0.688,
+      "step_count": 2,
+      "ingredients_text": "['8 heirloom tomatoes (960g), sliced', '1/2 x quantity shredded Slow-Roasted Lamb Shoulder', '300g (10 1/2 oz) goat cheese, crumbled', 'Seeds from 1 pomegranate', '1 long green chile, sliced', '1/2 x quantity Salsa Verde', 'Baby (micro) basil, to serve']",
+      "steps": [
+        "Divide the tomato, lamb, goat cheese, pomegranate, and chile between serving plates.",
+        "Drizzle with the salsa verde and sprinkle with basil to serve."
+      ]
+    },
+    {
+      "recipe_id": 1249,
+      "title": "Grilled Corn with Hot Paprika Oil and Manchego Cheese (Maíz Rustido)",
+      "required_recipe_ingredients": [
+        "cheese",
+        "corn"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "corn"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "oil",
+        "salt"
+      ],
+      "coverage_score": 0.4,
+      "specificity_score": 1.0,
+      "balance_score": 1.0,
+      "simple_score": 0.44,
+      "total_score": 0.6808,
+      "step_count": 12,
+      "ingredients_text": "['1 lime', '3 ears of corn, husks and silk removed', '1 teaspoon hot pimentón (smoked paprika)', '4 teaspoons extra-virgin olive oil', '1 ounce aged Manchego cheese', 'Maldon sea salt']",
+      "steps": [
+        "Heat a grill to high. (As an alternative, you could use a rack set over a gas burner.).",
+        "Trim the top and bottom off the lime.",
+        "Remove and reserve the zest.",
+        "Slice between the membranes to release the lime segments.",
+        "Reserve in a large bowl.",
+        "Grill the corn, turning to char evenly, until dark brown all over and tender, about 5 minutes.",
+        "When cool enough to handle, cut the kernels off the cobs.",
+        "Transfer to the bowl containing the lime segments and toss until well mixed."
+      ]
+    },
+    {
+      "recipe_id": 4055,
+      "title": "Mushroom Quesadillas",
+      "required_recipe_ingredients": [
+        "cheese",
+        "mushroom"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "mushroom"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [],
+      "coverage_score": 0.4,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.92,
+      "total_score": 0.6784,
+      "step_count": 6,
+      "ingredients_text": "['2 tortillas', '1/2 cup grated cheese, such as monterey jack or cheddar', '1/2 cup sliced mushrooms']",
+      "steps": [
+        "Heat a skillet over medium-high heat.",
+        "Place the tortilla in the pan and cook for about 1 minute, until it begins to bubble.",
+        "Flip the tortilla over and sprinkle cheese all over the top.",
+        "Once the cheese begins to melt, top half of the tortilla with mushrooms, and fold in half.",
+        "Cook for 2 minutes on each side, until the cheese is melted and everything is hot.",
+        "Remove the quesadilla from the heat, open, and add your choice of stuffings."
+      ]
+    }
+  ],
+  "recommended_with_room_temperature_pantry": [
+    {
+      "recipe_id": 1801,
+      "title": "Pasta Salad with Tomatoes and Corn",
+      "required_recipe_ingredients": [
+        "cheese",
+        "corn",
+        "pasta",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "corn",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "pasta"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil"
+      ],
+      "coverage_score": 0.6,
+      "specificity_score": 0.75,
+      "balance_score": 1.0,
+      "simple_score": 0.92,
+      "total_score": 0.7824,
+      "step_count": 6,
+      "ingredients_text": "['5 tablespoons olive oil', '5 tablespoons red wine vinegar', '1/2 cup chopped fresh basil', '2 large garlic cloves, chopped', '1 1/2 cups fresh corn kernels (cut from 3 ears) or frozen, thawed', '1 1/4 pounds plum tomatoes, chopped', '8 ounces penne pasta, freshly cooked', '1/2 cup grated Parmesan cheese']",
+      "steps": [
+        "Whisk 4 tablespoons oil, vinegar, basil and garlic in large bowl to blend.",
+        "Heat remaining 1 tablespoon oil in heavy large skillet over medium heat.",
+        "Add corn; sauté 3 minutes.",
+        "Add corn to dressing in bowl.",
+        "Add tomatoes, pasta and cheese to bowl and toss to blend.",
+        "Season salad with salt and pepper."
+      ]
+    },
+    {
+      "recipe_id": 4330,
+      "title": "Grandma-Style Pizza",
+      "required_recipe_ingredients": [
+        "cheese",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.4,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.92,
+      "total_score": 0.6784,
+      "step_count": 6,
+      "ingredients_text": "['One 28-oz. can whole peeled tomatoes', '2 anchovies', '2 garlic cloves', '6 tablespoons olive oil', '1/4 cup basil leaves', 'Salt', 'Pepper', '12 ounces fresh mozzarella, grated', 'Grandma-Style Pizza Dough']",
+      "steps": [
+        "Drain one 28-oz. can whole peeled tomatoes and pulse tomatoes with 2 anchovies, 2 garlic cloves, 6 tablespoons olive oil, and 1/4 cup basil leaves in a food processor or blender until mostly smooth (some texture is okay); season with salt and pepper.",
+        "A classic Grandma-just sauce and mozzarella-flips the usual script: Add cheese before sauce.",
+        "Master this basic pie and you're ready to improvise (see below for ideas).",
+        "Place a rack in lower third of oven and preheat to 525° or as high as oven will go.",
+        "Once Grandma-Style Pizza Dough has risen on baking sheet, top with 12 ounces fresh mozzarella, grated, and dot pie with 1 1/2 cups Fresh Tomato Pizza Sauce.",
+        "Bake pie until golden brown and crisp on bottom and sides, 20-30 minutes."
+      ]
+    },
+    {
+      "recipe_id": 126,
+      "title": "Grilled Mushroom  Antipasto Salad",
+      "required_recipe_ingredients": [
+        "cheese",
+        "mushroom"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "mushroom"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.4,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.84,
+      "total_score": 0.6688,
+      "step_count": 7,
+      "ingredients_text": "['2 lb. assorted mushrooms (such as crimini, shiitake, and/or maitake), wiped clean, trimmed, torn into big pieces if large', '7 Tbsp. extra-virgin olive oil, divided', 'Kosher salt', '2 Tbsp. Champagne vinegar or white wine vinegar', '1 tsp. Aleppo-style pepper', '1 tsp. dried oregano', '1 garlic clove, finely grated', 'Freshly ground black pepper', '2 oz. Parmesan, shaved', '½ cup Castelvetrano olives, coarsely chopped', '¼ cup drained Peppadew peppers in brine, coarsely chopped']",
+      "steps": [
+        "Prepare a grill for high heat.",
+        "Toss mushrooms and 3 Tbsp. oil in a large bowl to coat.",
+        "Grill, turning occasionally with tongs, until lightly charred, 2–6 minutes (depending on size and type).",
+        "Return to bowl; season with salt.",
+        "Whisk vinegar, Aleppo-style pepper, oregano, garlic, and remaining 4 Tbsp. oil in a small bowl to combine; season vinaigrette with salt and black pepper.",
+        "Pour over mushrooms and toss to coat.",
+        "Add Parmesan, olives, and Peppadew peppers; gently toss to combine."
+      ]
+    },
+    {
+      "recipe_id": 1778,
+      "title": "Ultimate Caprese Salad",
+      "required_recipe_ingredients": [
+        "bread",
+        "cheese",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "bread"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.4,
+      "specificity_score": 0.6667,
+      "balance_score": 1.0,
+      "simple_score": 0.84,
+      "total_score": 0.6655,
+      "step_count": 7,
+      "ingredients_text": "['1 pint mixed cherry tomatoes, preferably heirloom, halved', '7 tablespoons (or more) extra-virgin olive oil, divided', 'Flaky sea salt', '2 pounds mixed medium and large tomatoes, preferably heirloom, cut into thin slices and/or wedges', '8 ounces buffalo mozzarella or mozzarella, room temperature, torn into pieces', 'Coarsely ground black pepper', 'Small basil leaves and toasted country bread (for serving)']",
+      "steps": [
+        "Toss cherry tomatoes with 1 Tbsp. oil in a small bowl; season with salt.",
+        "Arrange tomato slices on a platter, slightly overlapping; season generously with salt.",
+        "Arrange mozzarella over tomatoes; lightly season mozzarella with salt.",
+        "Spoon cherry tomatoes over salad and drizzle with 6 Tbsp. oil; season with pepper.",
+        "Let stand 30 minutes to let flavors meld and release juices from tomatoes and mozzarella.",
+        "Top salad with basil and additional salt and oil, if desired.",
+        "Serve with bread alongside."
+      ]
+    },
+    {
+      "recipe_id": 3494,
+      "title": "French Bread Pizzas with Mozzarella and Pepperoni",
+      "required_recipe_ingredients": [
+        "bread",
+        "cheese",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "cheese",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "bread"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "pepper"
+      ],
+      "coverage_score": 0.4,
+      "specificity_score": 0.6667,
+      "balance_score": 1.0,
+      "simple_score": 0.84,
+      "total_score": 0.6655,
+      "step_count": 7,
+      "ingredients_text": "['1 (12–14\") soft loaf French or Italian bread, split in half lengthwise', '1 garlic clove, smashed', '1/2 cup store-bought tomato sauce', '1 cup coarsely grated mozzarella (about 4 ounces)', '3 ounces sliced pepperoni', '1/4 teaspoon crushed red-pepper flakes (optional)', '2 tablespoons coarsely chopped fresh basil']",
+      "steps": [
+        "Position rack in top third of oven and preheat to 425°F.",
+        "Place bread, cut side up, on a rimmed baking sheet and bake 5 minutes.",
+        "Remove from oven and rub cut sides with garlic.",
+        "Spread tomato sauce on cut sides of bread.",
+        "Top with mozzarella, pepperoni, and red-pepper flakes, if using.",
+        "Bake until cheese is melted and golden brown, about 10 minutes.",
+        "Top with basil."
+      ]
+    }
+  ]
+}

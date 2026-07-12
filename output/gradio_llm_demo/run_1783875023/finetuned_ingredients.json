@@ -1,0 +1,32 @@
+{
+  "label": "Fine-tuned Fridge2Recipe-Qwen3VL-8B",
+  "model_path": "/home/ma-user/work/Fridge2Recipe/models/fridge2recipe-qwen3vl-8b-hf",
+  "raw_output": "{\"ingredients\":[{\"name\":\"broccoli\",\"category\":\"vegetable\"},{\"name\":\"cauliflower\",\"category\":\"vegetable\"},{\"name\":\"cabbage\",\"category\":\"vegetable\"},{\"name\":\"pepper\",\"category\":\"vegetable\"},{\"name\":\"pork\",\"category\":\"protein\"}],\"uncertain_items\":[]}",
+  "parsed": {
+    "ingredients": [
+      {
+        "name": "broccoli",
+        "category": "vegetable"
+      },
+      {
+        "name": "cauliflower",
+        "category": "vegetable"
+      },
+      {
+        "name": "cabbage",
+        "category": "vegetable"
+      },
+      {
+        "name": "pepper",
+        "category": "vegetable"
+      },
+      {
+        "name": "pork",
+        "category": "protein"
+      }
+    ],
+    "uncertain_items": []
+  },
+  "load_time_sec": 23.45,
+  "inference_time_sec": 4.38
+}

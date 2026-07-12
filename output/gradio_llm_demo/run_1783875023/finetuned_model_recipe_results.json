@@ -1,0 +1,137 @@
+{
+  "input_ingredients_raw": "bell pepper,broccoli,cabbage,cauliflower,pork",
+  "detected_photo_ingredients": [
+    "broccoli",
+    "cabbage",
+    "cauliflower",
+    "pork"
+  ],
+  "mode": "dual-output: strict-best + pantry-recommended",
+  "seasonings_and_aromatics_assumed_available": [
+    "baking powder",
+    "baking soda",
+    "basil",
+    "chili",
+    "chili powder",
+    "cinnamon",
+    "cumin",
+    "garlic",
+    "garlic powder",
+    "ginger",
+    "oil",
+    "onion powder",
+    "oregano",
+    "paprika",
+    "pepper",
+    "salt",
+    "sauce",
+    "sesame oil",
+    "soy sauce",
+    "spice",
+    "spices",
+    "sugar",
+    "vinegar",
+    "water"
+  ],
+  "room_temperature_staples_assumed_available_in_recommended_mode": [
+    "bread",
+    "breadcrumbs",
+    "cereal",
+    "chickpea",
+    "chickpeas",
+    "cornmeal",
+    "flour",
+    "lentil",
+    "lentils",
+    "macaroni",
+    "noodle",
+    "noodles",
+    "oatmeal",
+    "oats",
+    "pasta",
+    "rice",
+    "spaghetti",
+    "starch"
+  ],
+  "top_k": 3,
+  "strict_best_matches": [
+    {
+      "recipe_id": 1825,
+      "title": "Big Red Slow-Cooker Pulled Pork",
+      "required_recipe_ingredients": [
+        "cabbage",
+        "pork"
+      ],
+      "matched_photo_ingredients": [
+        "cabbage",
+        "pork"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.5,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.35,
+      "total_score": 0.652,
+      "step_count": 16,
+      "ingredients_text": "['1 tablespoon plus 2 teaspoons kosher salt', '2 teaspoons freshly ground black pepper', '1 1/2 teaspoons ground cumin', '1 1/2 teaspoons smoked paprika', '3/4 teaspoon cayenne pepper', '1 (6-pound) skinless, boneless pork shoulder roast (pork butt or Boston butt)', '1 cup Big Red soda', '1/2 cup store-bought or homemade barbecue sauce (not too sweet)', '1 cup store-bought or homemade barbecue sauce (not too sweet)', '2 tablespoons (or more) Big Red soda', 'Kosher salt, freshly ground pepper (optional)', 'Hamburger buns, sliced pickles, and vinegar-based cabbage slaw (for serving)', 'A large slow-cooker (at least 6 quarts)']",
+      "steps": [
+        "Mix salt, black pepper, cumin, paprika, and cayenne in a small bowl.",
+        "Rub all over pork.",
+        "Stir soda and barbecue sauce in slow cooker.",
+        "Place pork in slow cooker, cover, and cook on low, spooning juices over top of pork or turning occasionally, until meat is very tender and falls apart when shredded with 2 forks, about 8 hours.",
+        "Transfer pork to a rimmed baking sheet and let cool slightly.",
+        "Shred pork with 2 forks.",
+        "Discard large pieces of unrendered fat or gristle.",
+        "Stir barbecue sauce and 2 Tbsp. soda in a medium bowl."
+      ]
+    }
+  ],
+  "recommended_with_room_temperature_pantry": [
+    {
+      "recipe_id": 731,
+      "title": "Better-Than-Takeout Stir-Fried Udon",
+      "required_recipe_ingredients": [
+        "cabbage",
+        "noodle",
+        "pork",
+        "rice"
+      ],
+      "matched_photo_ingredients": [
+        "cabbage",
+        "pork"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "noodle",
+        "rice"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "ginger",
+        "oil",
+        "pepper"
+      ],
+      "coverage_score": 0.5,
+      "specificity_score": 0.5,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.632,
+      "step_count": 15,
+      "ingredients_text": "['2 Tbsp. vegetable oil, divided', '4 cups very coarsely chopped green cabbage (about 1/4 medium head)', '2 (7-oz.) packages instant udon noodles, flavor packets discarded', '2 tsp. toasted sesame oil', '8 oz. ground pork', '5 scallions, white and pale green parts coarsely chopped, dark green parts thinly sliced', '2 tsp. finely grated peeled ginger', '1 tsp. crushed red pepper flakes', '1/3cup mirin (sweet Japanese rice wine)', '1/3 cup soy sauce', '1 Tbsp. toasted sesame seeds, plus more for serving']",
+      "steps": [
+        "Heat 1 Tbsp. vegetable oil in a large skillet over medium-high.",
+        "Cook cabbage, tossing often, until edges are browned, about 4 minutes.",
+        "Reduce heat to low and continue to cook, tossing often, until thickest parts of cabbage are tender, about 4 minutes longer.",
+        "Remove from heat; set aside.",
+        "Place noodles in a large heatproof bowl (or pot if you don’t have one) and cover with 6 cups boiling water.",
+        "Let sit 1 minute, stirring to break up noodles, then drain.",
+        "Transfer noodles back to bowl and toss with sesame oil.",
+        "Add reserved cabbage and wipe out skillet."
+      ]
+    }
+  ]
+}

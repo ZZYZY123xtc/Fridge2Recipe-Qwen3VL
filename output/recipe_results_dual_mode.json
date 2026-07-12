@@ -1,0 +1,456 @@
+{
+  "input_ingredients_raw": "tomato,egg,onion,chicken",
+  "detected_photo_ingredients": [
+    "chicken",
+    "egg",
+    "onion",
+    "tomato"
+  ],
+  "mode": "dual-output: strict-best + pantry-recommended",
+  "seasonings_and_aromatics_assumed_available": [
+    "baking powder",
+    "baking soda",
+    "basil",
+    "chili",
+    "chili powder",
+    "cinnamon",
+    "cumin",
+    "garlic",
+    "garlic powder",
+    "ginger",
+    "oil",
+    "onion powder",
+    "oregano",
+    "paprika",
+    "pepper",
+    "salt",
+    "sauce",
+    "sesame oil",
+    "soy sauce",
+    "spice",
+    "spices",
+    "sugar",
+    "vinegar",
+    "water"
+  ],
+  "room_temperature_staples_assumed_available_in_recommended_mode": [
+    "bread",
+    "breadcrumbs",
+    "cereal",
+    "chickpea",
+    "chickpeas",
+    "cornmeal",
+    "flour",
+    "lentil",
+    "lentils",
+    "macaroni",
+    "noodle",
+    "noodles",
+    "oatmeal",
+    "oats",
+    "pasta",
+    "rice",
+    "spaghetti",
+    "starch"
+  ],
+  "top_k": 5,
+  "strict_best_matches": [
+    {
+      "recipe_id": 3392,
+      "title": "Chicken Bolognese with Crispy Oregano",
+      "required_recipe_ingredients": [
+        "chicken",
+        "onion",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "chicken",
+        "onion",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.75,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.68,
+      "total_score": 0.7966,
+      "step_count": 9,
+      "ingredients_text": "['2 tablespoons extra-virgin olive oil', '1 cup oregano leaves', '1 yellow onion, finely chopped', '3 cloves garlic, crushed', '1 tablespoon chopped tarragon', '1 pound ground chicken', '1 cup dry white wine', '2 (14-ounce) cans chopped tomatoes', 'Sea salt and cracked black pepper', '1 pound pappardelle', 'Finely grated pecorino, to serve']",
+      "steps": [
+        "Heat the oil in a large non-stick frying pan over medium heat.",
+        "Add the oregano and cook for 1–2 minutes or until crispy.",
+        "Remove with a slotted spoon and set aside.",
+        "Add the onion, garlic and tarragon to the pan and cook, stirring, for 3–4 minutes or until softened.",
+        "Add the ground chicken and cook, breaking up any lumps with a wooden spoon, for 5–7 minutes or until golden.",
+        "Add the wine, tomatoes, salt and pepper and cook for 5–7 minutes or until reduced.",
+        "Cook the pasta in a large pot of boiling salted water for 8–10 minutes or until al dente.",
+        "Drain, add to the sauce and toss to combine."
+      ]
+    },
+    {
+      "recipe_id": 1986,
+      "title": "Mole Coloradito",
+      "required_recipe_ingredients": [
+        "chicken",
+        "onion",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "chicken",
+        "onion",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "cinnamon",
+        "garlic",
+        "oil",
+        "salt",
+        "sugar"
+      ],
+      "coverage_score": 0.75,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.35,
+      "total_score": 0.757,
+      "step_count": 23,
+      "ingredients_text": "['4 plum tomatoes, hulled', '3 tomatillos, husks removed, rinsed', '1/2 large white onion, halved', '1 head of garlic', '8 ancho chiles, ribs and seeds removed', '6 guajillo chiles, ribs and seeds removed', '1/4 cup raisins', '1/2 cup sesame seeds', '1/2 Ceylon cinnamon stick or 3/4 teaspoon ground cinnamon', '2 allspice berries', '2 whole cloves', '1 teaspoon cumin seeds', '2 tablespoons vegetable oil', '4 cups low-sodium chicken broth', 'Kosher salt', '2 ounces bittersweet chocolate, chopped', '2 tablespoons breadcrumbs', '1 tablespoon grated piloncillo (unrefined whole cane sugar) or dark brown sugar', 'A spice mill']",
+      "steps": [
+        "Place racks in upper and lower thirds of oven; preheat to 450°F.",
+        "Roast tomatoes, tomatillos, onion, and garlic on a rimmed baking sheet on upper rack until softened and browned in spots (vegetables should still hold their shape), 25–35 minutes.",
+        "Let cool slightly.",
+        "Cut the top off the garlic, exposing the cloves inside.",
+        "Squeeze out roasted garlic cloves into a blender.",
+        "Transfer remaining vegetables to blender and purée until smooth.",
+        "Scrape into a medium bowl.",
+        "While the vegetables are roasting, toast ancho and guajillo chiles on a clean rimmed baking sheet on lower rack until guajillo chiles are slightly darker in spots, about 4 minutes."
+      ]
+    },
+    {
+      "recipe_id": 3736,
+      "title": "Pan Bagnat Sandwich with Tuna, Anchovies, and Parsley",
+      "required_recipe_ingredients": [
+        "egg",
+        "onion",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "egg",
+        "onion",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.75,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.35,
+      "total_score": 0.757,
+      "step_count": 14,
+      "ingredients_text": "['1 crusty baguette, ends trimmed off', 'Olive oil (for drizzling)', '1 garlic clove, smashed', '4 jarred anchovy fillets', '1/4 cup thinly sliced onion', '1 tablespoon red wine vinegar', '1/4 teaspoon salt, plus more', '1/4 teaspoon freshly ground black pepper, plus more', '1 (6-ounce) jar tuna fillets in olive oil, drained, flaked', '1/4 cup fresh parsley leaves', '2 hard-boiled eggs, peeled, sliced', '2 tablespoons pitted and halved Nicoise olives', '1 medium ripe tomato, cored, thinly sliced']",
+      "steps": [
+        "Cut baguette in half crosswise with a serrated knife, then split each half lengthwise.",
+        "Drizzle cut sides of bread with oil and rub with garlic.",
+        "Arrange 2 anchovies on top half of each baguette.",
+        "Toss onion and vinegar in a medium bowl and season with 1/4 tsp. each salt and pepper.",
+        "Let stand 5 minutes.",
+        "Add tuna and parsley and toss gently to combine.",
+        "Taste and adjust seasoning.",
+        "Pile tuna mixture on bottom half of each baguette."
+      ]
+    },
+    {
+      "recipe_id": 2022,
+      "title": "Slow-Cooker Shredded Chicken",
+      "required_recipe_ingredients": [
+        "chicken",
+        "onion"
+      ],
+      "matched_photo_ingredients": [
+        "chicken",
+        "onion"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.5,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.92,
+      "total_score": 0.7204,
+      "step_count": 6,
+      "ingredients_text": "['4 pounds boneless, skinless chicken thighs', '2 medium onions, peeled, halved with root intact', '1 head of garlic, unpeeled, rinsed, halved crosswise', '2 bay leaves', '4 cups low-sodium chicken broth', '1 tablespoon (or more) kosher salt', '1 teaspoon (or more) freshly ground black pepper']",
+      "steps": [
+        "Mix chicken, onions, garlic, bay leaves, broth, salt, and pepper in a slow cooker.",
+        "Cover and cook until chicken shreds easily when pierced with a fork, about 4 hours on high or 6 hours on low.",
+        "Remove chicken from liquid and shred with a fork; taste and season with salt and pepper, if needed.",
+        "Strain stock through a fine-mesh sieve into a medium bowl; discard vegetables.",
+        "Store chicken and broth together or separately.",
+        "Chicken can be made 3 days ahead; cover and chill either in broth or separately, or freeze either together or separately up to 6 months."
+      ]
+    },
+    {
+      "recipe_id": 3533,
+      "title": "Caramelized Chipotle Chicken",
+      "required_recipe_ingredients": [
+        "chicken",
+        "onion"
+      ],
+      "matched_photo_ingredients": [
+        "chicken",
+        "onion"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "cinnamon",
+        "garlic",
+        "oil",
+        "sugar"
+      ],
+      "coverage_score": 0.5,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.84,
+      "total_score": 0.7108,
+      "step_count": 7,
+      "ingredients_text": "['1/4 cup extra-virgin olive oil', '8 large garlic cloves, thinly sliced (about 1/2 cup)', '2 medium onions, chopped (about 2 cups)', '1 cup ketchup', '2 tablespoons Dijon mustard', '2 tablespoons packed dark brown sugar', '1/4 cup chopped canned chipotle chiles in adobo (from a 7-ounce can)', '1 tablespoon Worcestershire sauce', '2 tablespoons cider vinegar', '1/2 teaspoon cinnamon', '2 whole chickens (about 3 1/2 pounds each), each cut into 8 pieces']",
+      "steps": [
+        "Heat oil in a 12-inch heavy skillet over medium-high heat until it shimmers.",
+        "Cook garlic, stirring constantly, until golden, then transfer with a slotted spoon to a plate.",
+        "Reduce heat to medium and cook onions, stirring occasionally, until golden-brown, about 15 minutes.",
+        "Add garlic and remaining ingredients, except chicken, to skillet with 1 teaspoon salt and 1/2 teaspoon pepper and simmer, stirring occasionally, until sauce is slightly thickened, about 25 minutes.",
+        "Preheat oven to 450°F with rack in middle.",
+        "Coat chicken with half of sauce, then roast, skin side up, in a 17-by 11-inch heavy 4-sided sheet pan 25 minutes.",
+        "Remove from oven and brush with remaining sauce, then continue roasting until chicken is cooked through and well browned in spots, 20 to 25 minutes more."
+      ]
+    }
+  ],
+  "recommended_with_room_temperature_pantry": [
+    {
+      "recipe_id": 1481,
+      "title": "Paella with Tomatoes and Eggs",
+      "required_recipe_ingredients": [
+        "egg",
+        "onion",
+        "rice",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "egg",
+        "onion",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "rice"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.75,
+      "specificity_score": 0.75,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.777,
+      "step_count": 26,
+      "ingredients_text": "['3 1/2 cups vegetable stock or water, plus more if needed', 'Large pinch saffron threads (optional)', '1 pound fresh tomatoes, cored, cut into thick wedges, and seeded', 'Salt and pepper', '4 tablespoons olive oil', '1 onion, chopped', '1 tablespoon minced garlic', '1 tablespoon tomato paste', '2 teaspoons smoked or other paprika', '2 cups Spanish or other short-grain white rice or parcooked short-grain brown rice', '4–6 eggs', 'Chopped fresh parsley for garnish']",
+      "steps": [
+        "Heat the oven to 450°F.",
+        "Warm the stock in a medium saucepan with the saffron if you’re using it.",
+        "Put the tomatoes in a bowl, sprinkle with salt and pepper, and drizzle them with 1 tablespoon of the olive oil.",
+        "Toss gently to coat.",
+        "Put the remaining oil in a large ovenproof skillet over medium-high heat.",
+        "Add the onion and garlic, sprinkle with salt and pepper, and cook, stirring occasionally, until the onion is soft, 3 to 5 minutes.",
+        "Stir in the tomato paste and paprika and cook for a minute more.",
+        "Add the rice and cook, stirring occasionally, until it’s shiny, another minute or 2."
+      ]
+    },
+    {
+      "recipe_id": 3692,
+      "title": "Crispy Chicken Cutlets with Cherry Tomato Panzanella",
+      "required_recipe_ingredients": [
+        "bread",
+        "chicken",
+        "onion",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "chicken",
+        "onion",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "bread"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "oil",
+        "pepper",
+        "salt",
+        "sugar"
+      ],
+      "coverage_score": 0.75,
+      "specificity_score": 0.75,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.777,
+      "step_count": 22,
+      "ingredients_text": "['1/4 small onion, thinly sliced', '3 tablespoons distilled white vinegar, divided', 'Kosher salt, freshly ground pepper', '6 tablespoons olive oil, divided', '1 cup torn country-style bread, (from about 1/4 small loaf)', '2 skin-on, bone-in chicken breasts', '2 tablespoons vegetable oil', '1 pound cherry tomatoes', 'Pinch of sugar', '3/4 cup parsley leaves with tender stems']",
+      "steps": [
+        "Combine onion and 2 tablespoons vinegar in a small bowl.",
+        "Season with salt and pepper; set aside.",
+        "Heat 2 tablespoons olive oil in a large skillet over medium-high.",
+        "Add bread; season with salt and pepper.",
+        "Cook, tossing, until golden brown, 5–8 minutes.",
+        "Transfer to a medium bowl.",
+        "Wipe out skillet.",
+        "Using a thin, sharp knife, cut bones and cartilage from chicken breasts."
+      ]
+    },
+    {
+      "recipe_id": 4114,
+      "title": "Skillet Chicken Pot Pie with Butternut Squash",
+      "required_recipe_ingredients": [
+        "chicken",
+        "egg",
+        "flour",
+        "onion"
+      ],
+      "matched_photo_ingredients": [
+        "chicken",
+        "egg",
+        "onion"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "flour"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.75,
+      "specificity_score": 0.75,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.777,
+      "step_count": 18,
+      "ingredients_text": "['1/4 cup olive oil', '1 cup frozen white pearl onions, thawed', '4 garlic cloves, finely chopped', '1 tablespoon chopped fresh sage', '1 small bunch kale, center ribs and stems removed, leaves chopped', 'Kosher salt, freshly ground pepper', '1/4 cup all-purpose flour', '3 cups low-sodium chicken broth', '1/2 small butternut squash, peeled, cut into 1/2\" pieces (about 1 1/2 cups)', '1/2 rotisserie chicken, meat torn into bite-size pieces (about 1 1/2 cups)', '1 sheet frozen puff pastry (such as Dufour or Pepperidge Farm), thawed', '1 large egg']",
+      "steps": [
+        "Place a rack in upper third of oven; preheat to 425°F.",
+        "Heat oil in an 8\" cast-iron or other heavy ovenproof skillet over medium-high heat.",
+        "Add onions; cook, stirring occasionally, until beginning to brown, about 4 minutes.",
+        "Reduce heat to medium-low.",
+        "Add garlic and sage to skillet and cook, stirring occasionally, until garlic begins to brown, about 2 minutes.",
+        "Add kale and season with salt and pepper.",
+        "Cook, tossing often, until wilted, about 4 minutes.",
+        "Sprinkle flour over."
+      ]
+    },
+    {
+      "recipe_id": 273,
+      "title": "Spicy Tomato–Tuna Noodle Skillet Casserole With Aioli",
+      "required_recipe_ingredients": [
+        "egg",
+        "noodle",
+        "onion",
+        "pasta",
+        "tomato"
+      ],
+      "matched_photo_ingredients": [
+        "egg",
+        "onion",
+        "tomato"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [
+        "noodle",
+        "pasta"
+      ],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.75,
+      "specificity_score": 0.6,
+      "balance_score": 1.0,
+      "simple_score": 0.35,
+      "total_score": 0.765,
+      "step_count": 23,
+      "ingredients_text": "['1 large egg yolk', '1 garlic clove, finely grated', '¼ tsp. kosher salt, plus more', '½ cup (or more) extra-virgin olive oil', '1 medium onion, cut into large pieces', '2 garlic cloves', '½ cup coarsely chopped roasted red peppers from a jar', '3 Tbsp. extra-virgin olive oil, plus more for drizzling', '12 oz. rigatoni, mezzi rigatoni, ditali, or other short or medium-length straight tube pasta', '2 (5–6-oz.) cans or jars oil-packed tuna', '1 oil-packed anchovy fillet, coarsely chopped', '1 tsp. kosher salt, divided', 'Freshly ground black pepper', '2 Tbsp. double-concentrated or regular tomato paste', '1 (14.5-oz.) can crushed tomatoes or whole peeled tomatoes with their juices, crushed', '1 tsp. ground turmeric', '¼ tsp. crushed red pepper flakes', 'Coarsely chopped parsley (for serving; optional)']",
+      "steps": [
+        "Whisk egg yolk, garlic, ¼ tsp. salt, and 2 tsp. water in a small bowl to combine.",
+        "Place bowl on a kitchen towel so it won’t slide around as you whisk and gradually stream in oil, whisking constantly until thick and emulsified.",
+        "Aioli should be thick but pourable; gradually whisk in more oil if needed.",
+        "Taste and season with more salt if desired.",
+        "Place rack in upper third of oven; preheat to 375°F.",
+        "Pulse onion, garlic, and roasted red peppers in a food processor until finely chopped; set aside.",
+        "Heat 3 Tbsp. olive oil in a 10” ovenproof skillet, preferably cast iron, over medium-low.",
+        "Add pasta and cook, stirring often, until evenly coated in oil and lightly browned, about 5 minutes (depending on the size and shape of your pasta, you may need to work in batches)."
+      ]
+    },
+    {
+      "recipe_id": 909,
+      "title": "Instant Pot Butternut Squash Hash",
+      "required_recipe_ingredients": [
+        "egg",
+        "onion"
+      ],
+      "matched_photo_ingredients": [
+        "egg",
+        "onion"
+      ],
+      "missing_non_pantry_ingredients": [],
+      "assumed_room_temperature_staples": [],
+      "ignored_seasoning_or_aromatics": [
+        "garlic",
+        "oil",
+        "pepper",
+        "salt"
+      ],
+      "coverage_score": 0.5,
+      "specificity_score": 1.0,
+      "balance_score": 0.6667,
+      "simple_score": 0.76,
+      "total_score": 0.7012,
+      "step_count": 8,
+      "ingredients_text": "['1/2 cup 1/4-inch-cubed butternut squash', 'Kosher salt and freshly ground black pepper', '1 teaspoon olive oil', '1 onion, roughly chopped', '1 bell pepper, roughly chopped', '1/2 teaspoon paprika', '1/2 teaspoon chili powder', '5 rosemary needles, minced', '1 garlic clove, minced', '2 large eggs']",
+      "steps": [
+        "In the Instant Pot, combine the butternut squash, a pinch each of salt and pepper, and the olive oil.",
+        "Set to “sauté, medium heat” and cook until lightly browned, about 5 minutes, stirring often to avoid burning.",
+        "Add the onion and bell pepper and sauté until softened, about 5 minutes.",
+        "Add the paprika, chili powder, rosemary, and garlic and toss to combine.",
+        "Hit “cancel.”.",
+        "Make 2 wells in the hash and crack the eggs into the wells.",
+        "Cover, choose the “egg” setting, and cook for 1 minute.",
+        "Quick-release the pressure and serve."
+      ]
+    }
+  ]
+}

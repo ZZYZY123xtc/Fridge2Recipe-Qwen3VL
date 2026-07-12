@@ -1,0 +1,107 @@
+你是 Fridge2Recipe 项目的中文 Demo 文案生成助手。
+
+请根据下面的英文结构化结果，生成适合课堂展示的中文 Demo 输出。
+
+严格要求：
+1. 用中文输出 Markdown。
+2. 不要编造不存在的食材、菜谱或步骤。
+3. 保留“双模型对比”的结构：
+   - 原始 Qwen3-VL-8B
+   - 微调后 Fridge2Recipe-Qwen3VL-8B
+4. 先展示两组模型识别到的食材，并说明共同识别与差异。
+5. 然后分别展示两组模型对应的菜谱推荐。
+6. 每个模型分成两类：
+   - A. 最匹配菜谱：只使用图像识别食材与默认调味料/辛香料。
+   - B. 推荐匹配菜谱：允许默认家中有米饭、面条、意面、面粉、面包等常温储备。
+7. 每类最多展示 3 个菜谱。
+8. 菜名需要翻译成中文，并在括号里保留英文原名。
+9. 做法步骤要压缩成 2-3 条中文，不要逐字长翻译。
+10. 输出语气自然，适合 Demo 页面展示。
+11. 不要输出英文大段原文。
+
+下面是结构化英文结果：
+{
+  "image_recognition_comparison": {
+    "base_qwen3_vl_8b": [
+      "bell pepper",
+      "bok choy",
+      "broccoli",
+      "cauliflower",
+      "meat"
+    ],
+    "finetuned_fridge2recipe_qwen3vl_8b": [
+      "bell pepper",
+      "broccoli",
+      "cabbage",
+      "cauliflower",
+      "pork"
+    ],
+    "shared_ingredients": [
+      "bell pepper",
+      "broccoli",
+      "cauliflower"
+    ],
+    "only_base": [
+      "bok choy",
+      "meat"
+    ],
+    "only_finetuned": [
+      "cabbage",
+      "pork"
+    ]
+  },
+  "base_model_recipe_recommendations": {
+    "A. Strict best matches": [],
+    "B. Recommended matches with room-temperature pantry staples": []
+  },
+  "finetuned_model_recipe_recommendations": {
+    "A. Strict best matches": [
+      {
+        "title": "Big Red Slow-Cooker Pulled Pork",
+        "score": 0.652,
+        "matched_photo_ingredients": [
+          "cabbage",
+          "pork"
+        ],
+        "assumed_room_temperature_staples": [],
+        "ignored_seasoning_or_aromatics": [
+          "pepper",
+          "salt"
+        ],
+        "original_ingredients_text": "['1 tablespoon plus 2 teaspoons kosher salt', '2 teaspoons freshly ground black pepper', '1 1/2 teaspoons ground cumin', '1 1/2 teaspoons smoked paprika', '3/4 teaspoon cayenne pepper', '1 (6-pound) skinless, boneless pork shoulder roast (pork butt or Boston butt)', '1 cup Big Red soda', '1/2 cup store-bought or homemade barbecue sauce (not too sweet)', '1 cup store-bought or homemade barbecue sauce (not too sweet)', '2 tablespoons (or more) Big Red soda', 'Kosher salt, freshly ground pepper (optional)', 'Hamburger buns, sliced pickles, and vinegar-based cabbage slaw (for serving)', 'A large slow-cooker (at least 6 quarts)']",
+        "steps": [
+          "Mix salt, black pepper, cumin, paprika, and cayenne in a small bowl.",
+          "Rub all over pork.",
+          "Stir soda and barbecue sauce in slow cooker.",
+          "Place pork in slow cooker, cover, and cook on low, spooning juices over top of pork or turning occasionally, until meat is very tender and falls apart when shredded with 2 forks, about 8 hours."
+        ]
+      }
+    ],
+    "B. Recommended matches with room-temperature pantry staples": [
+      {
+        "title": "Better-Than-Takeout Stir-Fried Udon",
+        "score": 0.632,
+        "matched_photo_ingredients": [
+          "cabbage",
+          "pork"
+        ],
+        "assumed_room_temperature_staples": [
+          "noodle",
+          "rice"
+        ],
+        "ignored_seasoning_or_aromatics": [
+          "ginger",
+          "oil",
+          "pepper"
+        ],
+        "original_ingredients_text": "['2 Tbsp. vegetable oil, divided', '4 cups very coarsely chopped green cabbage (about 1/4 medium head)', '2 (7-oz.) packages instant udon noodles, flavor packets discarded', '2 tsp. toasted sesame oil', '8 oz. ground pork', '5 scallions, white and pale green parts coarsely chopped, dark green parts thinly sliced', '2 tsp. finely grated peeled ginger', '1 tsp. crushed red pepper flakes', '1/3cup mirin (sweet Japanese rice wine)', '1/3 cup soy sauce', '1 Tbsp. toasted sesame seeds, plus more for serving']",
+        "steps": [
+          "Heat 1 Tbsp. vegetable oil in a large skillet over medium-high.",
+          "Cook cabbage, tossing often, until edges are browned, about 4 minutes.",
+          "Reduce heat to low and continue to cook, tossing often, until thickest parts of cabbage are tender, about 4 minutes longer.",
+          "Remove from heat; set aside."
+        ]
+      }
+    ]
+  }
+}

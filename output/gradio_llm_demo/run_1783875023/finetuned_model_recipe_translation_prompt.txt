@@ -1,0 +1,60 @@
+请将下面的英文菜谱推荐结果翻译成自然、清晰、适合中文用户阅读的中文。
+
+要求：
+1. 保留原有结构，不要新增不存在的菜谱或步骤。
+2. 菜谱标题翻译成中文。
+3. 食材名翻译成中文。
+4. 制作步骤翻译成中文。
+5. 推荐理由翻译成中文。
+6. 不要自由发挥，不要添加数据库中没有的信息。
+7. 如果英文中有少量无法确定的专有名词，可以保留英文并在括号中简单解释。
+
+英文推荐结果如下：
+{recipe_result}
+
+
+请将下面的英文菜谱推荐结果翻译并本地化成自然中文。需要保留两类输出：A类是最匹配菜谱，B类是推荐匹配菜谱。解释清楚B类默认用户家中有米饭、面条、面粉等常温储备食材。
+
+Detected photo ingredients: broccoli, cabbage, cauliflower, pork
+Mode: dual-output
+Section A: Strict best matches use only detected photo ingredients plus common seasonings/aromatics.
+Section B: Recommended matches may additionally assume room-temperature staples such as rice, noodles, pasta, flour and bread.
+
+================================================================================
+A. Strict Best Matches
+================================================================================
+Recommendation 1: Big Red Slow-Cooker Pulled Pork
+Score: 0.652
+Matched photo ingredients: cabbage, pork
+Ignored seasonings/aromatics: pepper, salt
+Original ingredients text:
+['1 tablespoon plus 2 teaspoons kosher salt', '2 teaspoons freshly ground black pepper', '1 1/2 teaspoons ground cumin', '1 1/2 teaspoons smoked paprika', '3/4 teaspoon cayenne pepper', '1 (6-pound) skinless, boneless pork shoulder roast (pork butt or Boston butt)', '1 cup Big Red soda', '1/2 cup store-bought or homemade barbecue sauce (not too sweet)', '1 cup store-bought or homemade barbecue sauce (not too sweet)', '2 tablespoons (or more) Big Red soda', 'Kosher salt, freshly ground pepper (optional)', 'Hamburger buns, sliced pickles, and vinegar-based cabbage slaw (for serving)', 'A large slow-cooker (at least 6 quarts)']
+Steps:
+1. Mix salt, black pepper, cumin, paprika, and cayenne in a small bowl.
+2. Rub all over pork.
+3. Stir soda and barbecue sauce in slow cooker.
+4. Place pork in slow cooker, cover, and cook on low, spooning juices over top of pork or turning occasionally, until meat is very tender and falls apart when shredded with 2 forks, about 8 hours.
+5. Transfer pork to a rimmed baking sheet and let cool slightly.
+6. Shred pork with 2 forks.
+7. Discard large pieces of unrendered fat or gristle.
+8. Stir barbecue sauce and 2 Tbsp. soda in a medium bowl.
+
+================================================================================
+B. Recommended Matches With Room-Temperature Pantry Staples
+================================================================================
+Recommendation 1: Better-Than-Takeout Stir-Fried Udon
+Score: 0.632
+Matched photo ingredients: cabbage, pork
+Assumed room-temperature staples: noodle, rice
+Ignored seasonings/aromatics: ginger, oil, pepper
+Original ingredients text:
+['2 Tbsp. vegetable oil, divided', '4 cups very coarsely chopped green cabbage (about 1/4 medium head)', '2 (7-oz.) packages instant udon noodles, flavor packets discarded', '2 tsp. toasted sesame oil', '8 oz. ground pork', '5 scallions, white and pale green parts coarsely chopped, dark green parts thinly sliced', '2 tsp. finely grated peeled ginger', '1 tsp. crushed red pepper flakes', '1/3cup mirin (sweet Japanese rice wine)', '1/3 cup soy sauce', '1 Tbsp. toasted sesame seeds, plus more for serving']
+Steps:
+1. Heat 1 Tbsp. vegetable oil in a large skillet over medium-high.
+2. Cook cabbage, tossing often, until edges are browned, about 4 minutes.
+3. Reduce heat to low and continue to cook, tossing often, until thickest parts of cabbage are tender, about 4 minutes longer.
+4. Remove from heat; set aside.
+5. Place noodles in a large heatproof bowl (or pot if you don’t have one) and cover with 6 cups boiling water.
+6. Let sit 1 minute, stirring to break up noodles, then drain.
+7. Transfer noodles back to bowl and toss with sesame oil.
+8. Add reserved cabbage and wipe out skillet.

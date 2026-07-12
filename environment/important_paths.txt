@@ -1,0 +1,9 @@
+DIR	3 files	app
+DIR	6 files	scripts
+DIR	1 files	docs
+DIR	11 files	data/processed
+FILE	12320768	data/recipe_dataset/recipe-dataset/5k-recipes.db
+DIR	15 files	models/fridge2recipe-qwen3vl-8b-hf
+DIR	5 files	ckpt/qwen3vl_fridge_sft_200/iter_0000200
+DIR	17 files	MindSpeed-MM/model_from_hf/Qwen3-VL-8B-Instruct
+DIR	8 files	output/test2_dual_model_demo

@@ -1,0 +1,11 @@
+{
+  "ingredients": [
+    {"name": "broccoli", "category": "vegetable"},
+    {"name": "cauliflower", "category": "vegetable"},
+    {"name": "cucumber", "category": "vegetable"},
+    {"name": "bell pepper", "category": "vegetable"},
+    {"name": "bok choy", "category": "vegetable"},
+    {"name": "beef", "category": "meat"}
+  ],
+  "uncertain_items": []
+}

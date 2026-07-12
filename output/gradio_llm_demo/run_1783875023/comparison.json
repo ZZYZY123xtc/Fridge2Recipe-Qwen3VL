@@ -1,0 +1,32 @@
+{
+  "image": "/home/ma-user/work/Fridge2Recipe/uploads/demo_1783875023_fridge_test.jpg",
+  "base_items": [
+    "bell pepper",
+    "bok choy",
+    "broccoli",
+    "cauliflower",
+    "meat"
+  ],
+  "finetuned_items": [
+    "bell pepper",
+    "broccoli",
+    "cabbage",
+    "cauliflower",
+    "pork"
+  ],
+  "shared_ingredients": [
+    "bell pepper",
+    "broccoli",
+    "cauliflower"
+  ],
+  "only_base": [
+    "bok choy",
+    "meat"
+  ],
+  "only_finetuned": [
+    "cabbage",
+    "pork"
+  ],
+  "base_recipe_json": "/home/ma-user/work/Fridge2Recipe/output/gradio_llm_demo/run_1783875023/base_model_recipe_results.json",
+  "finetuned_recipe_json": "/home/ma-user/work/Fridge2Recipe/output/gradio_llm_demo/run_1783875023/finetuned_model_recipe_results.json"
+}
