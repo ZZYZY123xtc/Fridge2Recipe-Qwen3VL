@@ -1,0 +1,130 @@
+{
+  "input_ingredients": [
+    "bok choy",
+    "broccoli",
+    "carrot",
+    "cauliflower",
+    "garlic",
+    "meat",
+    "red bell pepper",
+    "zucchini"
+  ],
+  "ready_now": [
+    {
+      "recipe_id": 372,
+      "title": "Chinese Broccoli With Soy Paste",
+      "matched_ingredients": [
+        "broccoli"
+      ],
+      "missing_ingredients": [],
+      "status": "ready_now",
+      "reason": "You already have the required core ingredients.",
+      "ingredients": [
+        "1 lb. Chinese broccoli or broccolini, trimmed, cut in thirds crosswise",
+        "¼ cup soy paste (such as Yu Ding Xing)"
+      ],
+      "instructions": "Set a steamer basket in a large pot filled with 1\" water, cover pot, and bring water to a boil. Add broccoli to steamer basket, cover pot, and steam broccoli until crisp-tender, about 5 minutes.\nMeanwhile, whisk soy paste and 2 Tbsp. water in a large bowl.\nArrange broccoli on a platter and drizzle sauce over."
+    },
+    {
+      "recipe_id": 3208,
+      "title": "Roasted Veg With Nutritional Yeast",
+      "matched_ingredients": [
+        "broccoli"
+      ],
+      "missing_ingredients": [],
+      "status": "ready_now",
+      "reason": "You already have the required core ingredients.",
+      "ingredients": [
+        "2 small heads of broccoli, cut into florets with some stalk attached, or 1 medium acorn squash, seeds removed, cut into 1/2-inch slices",
+        "2 tablespoons virgin coconut oil, warmed to liquefy if needed",
+        "Kosher salt, freshly ground pepper",
+        "2 tablespoons nutritional yeast"
+      ],
+      "instructions": "Preheat oven to 425°F. Toss vegetables with oil on a rimmed baking sheet to coat; season with salt and pepper. Roast until deep golden brown and tender, 20–25 minutes. Let cool slightly, then toss with nutritional yeast.\nVeggies can be made 5 days ahead. Cover and chill."
+    },
+    {
+      "recipe_id": 418,
+      "title": "Crispy Sheet-Pan Broccoli",
+      "matched_ingredients": [
+        "broccoli"
+      ],
+      "missing_ingredients": [],
+      "status": "ready_now",
+      "reason": "You already have the required core ingredients.",
+      "ingredients": [
+        "3 large heads broccoli (3 ½ to 4 pounds total), trimmed, cut into florets with some stalk attached (cut the florets in half if large)",
+        "½ cup olive oil",
+        "Kosher salt",
+        "Freshly ground black pepper"
+      ],
+      "instructions": "Set the racks in the upper and lower thirds of the oven and preheat it to 425°F.\nLine two large rimmed baking sheets with parchment paper. Divide the broccoli between the sheets, arranging them in a single layer. Drizzle each sheet of broccoli with ¼ cup oil, then season each with ½ teaspoon salt and a few grinds of pepper. Roast, stirring once and rotating the sheets halfway through, until the broccoli is crispy and charred in spots, 35 to 40 minutes. Taste and adjust the seasoning, if desired."
+    }
+  ],
+  "buy_one": [
+    {
+      "recipe_id": 4091,
+      "title": "Maple Roast Vegetables",
+      "matched_ingredients": [
+        "carrot"
+      ],
+      "missing_ingredients": [
+        "onion"
+      ],
+      "status": "buy_one",
+      "reason": "Only one additional core ingredient is needed: onion.",
+      "ingredients": [
+        "7 carrots, peeled, sliced in half lengthwise, then cut into 2-inch pieces",
+        "2 red bell peppers, cut into large chunks",
+        "1 delicata squash, unpeeled, split lengthwise, seeds removed and cut into half moons (you could also use peeled butternut squash)",
+        "1 yellow onion, cut into wedges",
+        "2 tablespoons maple syrup",
+        "2 teaspoons oil",
+        "1 tablespoon kosher or sea salt"
+      ],
+      "instructions": "Preheat oven to 425 degrees.\nPlace all the ingredients in a bowl and toss to coat the vegetables (at this point you can place the vegetables in a large zipper bag and refrigerate overnight).\nPour the vegetables on to a foil lined sheet tray and roast for 50 minutes, stirring halfway through, or until tender and golden.\nServe."
+    },
+    {
+      "recipe_id": 3442,
+      "title": "\"Burnt\" Carrots and Parsnips",
+      "matched_ingredients": [
+        "carrot"
+      ],
+      "missing_ingredients": [
+        "onion"
+      ],
+      "status": "buy_one",
+      "reason": "Only one additional core ingredient is needed: onion.",
+      "ingredients": [
+        "1 1/2 pounds carrots, peeled, halved lengthwise, cut into 4\" pieces",
+        "1 1/2 pounds parsnips, peeled, cut into 4\" pieces",
+        "2 tablespoons olive oil",
+        "Kosher salt, freshly ground pepper",
+        "1/4 medium onion, finely chopped",
+        "4 tablespoons unsalted butter, cut into pieces",
+        "1/4 cup bourbon",
+        "3 tablespoons dark brown sugar"
+      ],
+      "instructions": "Preheat oven to 450°F. Toss carrots, parsnips, and oil on a rimmed baking sheet; season with salt and pepper. Roast, tossing occasionally, until tender and charred in spots, 20–25 minutes.\nRemove vegetables from oven, add onion, butter, bourbon, and brown sugar, and toss to coat. Roast, tossing occasionally, until sugars have caramelized and vegetables are completely softened, 8–10 minutes.\nTransfer vegetables to a platter and pour any juices over."
+    },
+    {
+      "recipe_id": 847,
+      "title": "Root Vegetable Hash",
+      "matched_ingredients": [
+        "carrot"
+      ],
+      "missing_ingredients": [
+        "onion"
+      ],
+      "status": "buy_one",
+      "reason": "Only one additional core ingredient is needed: onion.",
+      "ingredients": [
+        "2 tablespoons coconut oil",
+        "6 cups small-diced root vegetables, such as beets, carrots, turnips, rutabagas, and/or parsnips",
+        "1 medium onion, diced small",
+        "2 teaspoons chopped fresh rosemary",
+        "Sea salt to taste"
+      ],
+      "instructions": "Heat the coconut oil in a large, heavy-bottom skillet over medium-high heat. When the oil is hot, add the root vegetables. Sauté, stirring occasionally to prevent sticking, for about 10 minutes. Next, add the onion, and continue sautéing until the vegetables are tender and have started to meld together. Sprinkle in the rosemary and salt to taste. Serve warm."
+    }
+  ]
+}

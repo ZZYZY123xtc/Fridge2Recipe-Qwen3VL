@@ -1,287 +1,275 @@
-# Fridge2Recipe 前期准备文件
-
-项目名：**Fridge2Recipe：基于 Qwen3-VL 轻量微调的食材识别与智能菜谱推荐系统**
-
-本准备包采用 Plan B：
-
-```text
-内部英文处理：图片 → 英文食材 JSON → 英文 SQLite 菜谱检索 → 英文推荐结果
-最终中文展示：把英文推荐结果交给大语言模型翻译成中文
-```
-
-这样可以避免复杂的中英文双向映射，先把课程项目的最小闭环跑通。
-
+# 🧊 Fridge2Recipe-Qwen3VL
+基于 **Qwen3-VL-8B-Instruct** 的冰箱食材识别与智能菜谱推荐系统。
+本项目完成从：
+> 冰箱图片 → 多模态食材识别 → 菜谱数据库检索 → 中文菜谱展示
+的完整闭环。项目基于华为昇腾 NPU 平台，使用 **MindSpeed-MM + FSDP2** 完成 Qwen3-VL 多模态模型微调，
+并部署了一套 Base / Finetuned 双模型对比 Demo。
 ---
 
-## 1. 文件结构
+# ✨ Project Overview
+## 核心功能
+### 1. 多模态食材识别
+输入：
+- 冰箱图片
+- 食材图片
+输出：
+```json
+{
+  "ingredients": [
+    "broccoli",
+    "carrot",
+    "garlic"
+  ]
+}
 
-```text
-Fridge2Recipe_prepare/
-├── README.md
+模型：
+Base Qwen3-VL-8B-Instruct
+Fridge2Recipe Finetuned Qwen3-VL
+2. 双模型效果对比
+Demo 同时展示：
+模型作用
+Base Qwen3-VL原始视觉语言能力
+Finetuned Qwen3-VL食材任务微调模型
+3. 菜谱检索推荐
+识别结果不会直接让模型自由编造菜谱。
+系统采用：
+食材识别
+    ↓
+SQLite 菜谱数据库
+    ↓
+ingredient matching
+    ↓
+推荐排序
+    ↓
+中文展示
+
+优点：
+菜谱来源可追溯
+避免幻觉
+可以展示真实食材匹配关系
+🏗️ System Architecture
+             Refrigerator Image
+                    |
+                    |
+          +---------+---------+
+          |                   |
+     Base Qwen3-VL       Finetuned Qwen3-VL
+          |                   |
+          +---------+---------+
+                    |
+            Ingredient JSON
+                    |
+                    |
+        SQLite Recipe Retrieval
+                    |
+          +---------+---------+
+          |
+   Recipe Ranking System
+          |
+          |
+    Qwen3-VL Chinese Formatter
+          |
+          |
+       Gradio Web Demo
+📊 Dataset
+
+项目使用 COCO 格式食材数据进行多模态 SFT。
+最终数据：
+SplitImagesAnnotations
+Train12,59853,585
+Valid1,4026,719
+Test1,1226,896
+数据处理：
+类别名称统一
+下划线、连字符标准化
+单复数归一化
+删除无效样本
+转换为 Qwen3-VL 多模态 SFT 格式
+训练样例：
+{
+ "images":[
+   "fridge_image.jpg"
+ ],
+ "messages":[
+   {
+    "role":"user",
+    "content":"<image>\nList all food ingredients."
+   },
+   {
+    "role":"assistant",
+    "content":
+    "{\"ingredients\":[\"broccoli\"]}"
+   }
+ ]
+}
+
+🚀 Model Training
+Environment
+ItemConfiguration
+PlatformHuawei ModelArts
+AcceleratorAscend NPU
+Device4 × Ascend 910B
+FrameworkMindSpeed-MM
+ParallelismFSDP2
+ModelQwen3-VL-8B-Instruct
+PyTorch2.7.1
+torch_npu2.7.1
+Training Configuration
+micro_batch_size: 1
+global_batch_size: 8
+lr: 1e-5
+lr_decay_style: cosine
+lr_warmup_fraction: 0.1
+seq_length: 1024
+train_iters: 1575
+save_interval: 525
+最终保存并测试：
+iteration 1050
+
+约：
+0.67 epoch
+🔧 Training Strategy
+
+冻结策略：
+vision_encoder:
+    freeze: true
+
+vision_projector:
+    freeze: false
+
+text_decoder:
+    freeze: false
+
+设计：
+保留视觉编码器能力
+学习食材任务视觉映射
+学习结构化 JSON 输出
+
+📦 Model Conversion
+训练使用 Torch Distributed Checkpoint。
+
+训练前：
+HF Model
+    |
+    ↓
+DCP format
+
+训练后：
+DCP checkpoint
+    |
+    ↓
+HF format
+
+转换：
+mm-convert Qwen3VLConverter dcp_to_hf \
+ --load_dir iter_0001050 \
+ --save_dir fridge2recipe-recall-1050-hf \
+ --model_assets_dir Qwen3-VL-8B-Instruct
+
+🍳 Recipe Recommendation
+
+菜谱数据库：
+SQLite
+ |
+ + recipes
+ |
+ + recipe_ingredient_index
+
+推荐策略：
+现在就能做
+
+条件：
+missing ingredients = 0
+补买一种食材即可
+
+条件：
+missing ingredients = 1
+
+系统内部排序：
+ingredient matching
+        +
+nutrition preference
+        +
+cooking difficulty
+用户界面不会展示内部评分。
+🖥️ Inference Demo
+Install
+pip install -r requirements-inference.txt
+Launch
+python app/dual_model_recipe_demo.py
+
+ModelArts Notebook:
+https://xxx/proxy/7860/
+💾 Large Files
+
+由于 GitHub 文件限制：
+以下内容不上传：
+models/
+ckpt/
+*.safetensors
+training images
+training dataset
+MindSpeed-MM source
+
+模型文件保存于：
+Huawei OBS
+恢复后即可运行。
+
+📁 Repository Structure
+Fridge2Recipe-Qwen3VL/
+
+├── app/
+│   ├── dual_model_recipe_demo.py
+│   └── infer_qwen3vl_ingredients.py
+│
 ├── scripts/
 │   ├── prepare_food_mllm.py
 │   ├── build_recipe_index.py
-│   ├── recommend_recipes.py
-│   └── translate_recipe_prompt.txt
-├── data/
-│   └── processed/
-│       └── ingredient_alias.csv
-└── configs/
-    └── finetune_qwen3vl_fridge_notes.md
-```
-
----
-
-## 2. 每个文件的作用
-
-| 文件 | 作用 |
-|---|---|
-| `prepare_food_mllm.py` | 把 FOOD-INGREDIENTS 的 COCO 标注转成多模态 SFT JSON |
-| `build_recipe_index.py` | 读取 `5k-recipes.db`，根据英文 alias 建菜谱食材索引 |
-| `recommend_recipes.py` | 输入英文食材列表，输出 Top 2-3 个英文菜谱推荐 |
-| `translate_recipe_prompt.txt` | 把英文推荐结果翻译成中文展示时使用的提示词 |
-| `ingredient_alias.csv` | 英文食材标准名 + 英文别名 + 类别，用于英文菜谱匹配 |
-| `finetune_qwen3vl_fridge_notes.md` | 进入 4 卡 Notebook 后修改 Qwen3-VL 微调脚本的备忘录 |
-
----
-
-## 3. 进入 4 卡 Notebook 后创建目录
-
-```bash
-cd /home/ma-user/work
-mkdir -p Fridge2Recipe
-cd Fridge2Recipe
-
-mkdir -p scripts data/food_ingredients data/recipe_dataset data/processed configs output logs ckpt submit
-```
-
-把准备包里的文件上传到对应位置：
-
-```text
-scripts/prepare_food_mllm.py
-scripts/build_recipe_index.py
-scripts/recommend_recipes.py
-scripts/translate_recipe_prompt.txt
-data/processed/ingredient_alias.csv
-configs/finetune_qwen3vl_fridge_notes.md
-README.md
-```
-
----
-
-## 4. 下载 FOOD-INGREDIENTS dataset
-
-从 Roboflow Universe 下载 FOOD-INGREDIENTS dataset，格式选择 **COCO JSON**。
-
-解压后整理为：
-
-```text
-/home/ma-user/work/Fridge2Recipe/data/food_ingredients/
-├── train/_annotations.coco.json
-├── valid/_annotations.coco.json
-└── test/_annotations.coco.json
-```
-
-如果目录名多了一层，例如 `FOOD-INGREDIENTS-DATASET-4/`，可以复制：
-
-```bash
-cp -r FOOD-INGREDIENTS-DATASET-4/train /home/ma-user/work/Fridge2Recipe/data/food_ingredients/
-cp -r FOOD-INGREDIENTS-DATASET-4/valid /home/ma-user/work/Fridge2Recipe/data/food_ingredients/
-cp -r FOOD-INGREDIENTS-DATASET-4/test  /home/ma-user/work/Fridge2Recipe/data/food_ingredients/
-```
-
----
-
-## 5. 下载 recipe-dataset
-
-```bash
-cd /home/ma-user/work/Fridge2Recipe/data/recipe_dataset
-git clone https://github.com/josephrmartinez/recipe-dataset.git
-cd recipe-dataset
-ls
-```
-
-检查 SQLite：
-
-```bash
-sqlite3 5k-recipes.db ".tables"
-sqlite3 5k-recipes.db ".schema recipes"
-sqlite3 5k-recipes.db "SELECT Title, Ingredients, Instructions FROM recipes LIMIT 3;"
-```
-
----
-
-## 6. 转换 FOOD-INGREDIENTS 为多模态 SFT 数据
-
-```bash
-cd /home/ma-user/work/Fridge2Recipe
-
-python scripts/prepare_food_mllm.py \
-  --data-root /home/ma-user/work/Fridge2Recipe/data/food_ingredients \
-  --output-dir /home/ma-user/work/Fridge2Recipe/data/processed \
-  --alias /home/ma-user/work/Fridge2Recipe/data/processed/ingredient_alias.csv \
-  --max-train 1000 \
-  --max-valid 200 \
-  --max-test 200
-```
-
-输出：
-
-```text
-data/processed/food_ingredients_mllm_train.json
-data/processed/food_ingredients_mllm_valid.json
-data/processed/food_ingredients_mllm_test.json
-data/processed/unmapped_categories_train.txt
-data/processed/prepare_food_mllm_summary.json
-```
-
-如果想保留 alias 表里没有的食材类别，可以加：
-
-```bash
---keep-unmapped
-```
-
-但第一版建议先不加，只训练常见食材，减少噪声。
-
----
-
-## 7. 建立菜谱食材索引
-
-```bash
-cd /home/ma-user/work/Fridge2Recipe
-
-python scripts/build_recipe_index.py \
-  --db /home/ma-user/work/Fridge2Recipe/data/recipe_dataset/recipe-dataset/5k-recipes.db \
-  --alias /home/ma-user/work/Fridge2Recipe/data/processed/ingredient_alias.csv
-```
-
-它会在原 SQLite 里新建：
-
-```text
-recipe_ingredient_index
-```
-
-这个表用于后续推荐。它不会重写原始菜谱内容。
-
----
-
-## 8. 测试菜谱推荐
-
-```bash
-cd /home/ma-user/work/Fridge2Recipe
-
-python scripts/recommend_recipes.py \
-  --db /home/ma-user/work/Fridge2Recipe/data/recipe_dataset/recipe-dataset/5k-recipes.db \
-  --alias /home/ma-user/work/Fridge2Recipe/data/processed/ingredient_alias.csv \
-  --ingredients "tomato,egg,rice,onion,chicken" \
-  --top-k 3 \
-  --output-json output/recipe_results.json \
-  --output-txt output/recipe_results_en.txt \
-  --translation-prompt scripts/translate_recipe_prompt.txt \
-  --translation-prompt-out output/recipe_translation_prompt.txt
-```
-
-输出结果是英文推荐。最后把 `output/recipe_translation_prompt.txt` 交给大语言模型，即可生成中文展示版。
-
----
-
-## 9. MindSpeed-MM / Qwen3-VL 微调
-
-先看：
-
-```text
-configs/finetune_qwen3vl_fridge_notes.md
-```
-
-大致流程：
-
-```bash
-cd /home/ma-user/work/Fridge2Recipe
-source /usr/local/Ascend/ascend-toolkit/set_env.sh
-source /usr/local/Ascend/nnal/atb/set_env.sh
-
-git clone --branch 26.0.0 https://gitcode.com/Ascend/MindSpeed-MM.git
-cd MindSpeed-MM
-
-bash scripts/install.sh --megatron --msid 96bc0a3bf3398bf45ac26e0bded95ee174ac449b
-pip install -r examples/qwen3vl/requirements.txt
-```
-
-然后根据课程指导下载/转换 Qwen3-VL 权重，并复制修改训练脚本：
-
-```bash
-cp examples/qwen3vl/finetune_qwen3vl_8B.sh \
-   examples/qwen3vl/finetune_qwen3vl_8B_fridge.sh
-```
-
-重点改：
-
-```text
-DATASET_PATH=/home/ma-user/work/Fridge2Recipe/data/processed/food_ingredients_mllm_train.json
-SAVE_PATH=/home/ma-user/work/Fridge2Recipe/ckpt/qwen3vl_fridge_lora
-```
-
-建议第一轮：
-
-```text
-train_iters=100-300
-micro_batch_size=1
-global_batch_size=8
-seq_length=1024
-lr=1e-5
-LoRA rank=8
-```
-
-启动训练：
-
-```bash
-bash examples/qwen3vl/finetune_qwen3vl_8B_fridge.sh
-```
-
----
-
-## 10. 打包提交成果
-
-训练和测试结束后：
-
-```bash
-cd /home/ma-user/work/Fridge2Recipe
-mkdir -p submit
-
-cp -r scripts submit/
-cp -r configs submit/
-cp -r data/processed submit/
-cp -r output submit/ || true
-cp -r logs submit/ || true
-cp data/recipe_dataset/recipe-dataset/5k-recipes.db submit/ || true
-cp -r ckpt/qwen3vl_fridge_lora submit/ckpt || true
-
-zip -r Fridge2Recipe_submit.zip submit
-```
-
-下载 `Fridge2Recipe_submit.zip` 后再关闭 4 卡 Notebook。
-
----
-
-## 11. 课堂展示建议
-
-展示时强调：
-
-1. 模型负责识别食材并输出结构化 JSON；
-2. 菜谱推荐来自 SQLite 数据库，不是模型凭空编菜谱；
-3. 英文检索保证和英文菜谱库匹配稳定；
-4. 最后一层中文翻译只负责展示，不改变检索结果；
-5. 项目完成了多模态微调、数据库检索、推荐排序和中文展示的闭环。
-
-推荐准备材料：
-
-```text
-predictions_before.json
-predictions_after.json
-recipe_results.json
-recipe_results_en.txt
-recipe_results_zh.txt
-训练日志截图
-Gradio 或命令行 Demo 截图
-1 分钟录屏
-```
+│   └── recommend_recipes.py
+│
+├── configs/
+│   ├── qwen3vl_fridge_2npu.yaml
+│   └── qwen3vl_fridge_4npu.yaml
+│
+├── docs/
+│   ├── TECHNICAL_REPORT_V2.md
+│   └── KNOWN_ISSUES_V2.md
+│
+├── examples/
+│   └── v2/
+│
+└── README.md
+
+⚠️ Known Issues
+实验发现：
+微调效果一般，对于模糊图片，角落位置的识别优于基本模型，但是其他情况劣于基本模型
+原因分析：
+
+训练数据多数为单目标或少目标图片；
+COCO 标签可能遗漏部分可见食材；
+SFT 学习了保守输出模式；
+全参数 Text Decoder 更新可能覆盖通用能力；
+训练分布和真实冰箱场景存在差异。
+
+详细分析：
+docs/KNOWN_ISSUES_V2.md
+
+🔮 Future Improvements
+下一版本计划：
+使用真实冰箱多食材数据
+人工补全所有可见食材
+增加遮挡、小目标样本
+使用 Recall/F1 评价
+尝试 LoRA 或 Projector-only tuning
+支持用户修改识别结果
+
+📚 Documentation
+详细技术报告：
+docs/TECHNICAL_REPORT_V2.md
+部署说明：
+docs/DEPLOYMENT_1NPU.md
+Version
+Current:
+v2.0.0
+Branch:
+v2-fridge-recall
