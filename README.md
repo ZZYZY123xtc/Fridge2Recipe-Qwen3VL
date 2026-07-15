@@ -104,6 +104,9 @@ Test1,1226,896
 }
 
 🚀 Model Training
+MindSpeed-MM环境搭建
+
+
 Environment
 ItemConfiguration
 PlatformHuawei ModelArts
