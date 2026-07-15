@@ -105,6 +105,53 @@ Test1,1226,896
 
 🚀 Model Training
 MindSpeed-MM环境搭建
+针对本次实战的 Qwen3vl 系列模型，MindSpeed-MM 提供一键安装脚本，按照如下指令运行即
+可安装环境
+# 设置环境变量
+source /usr/local/Ascend/ascend-toolkit/set_env.sh
+source /usr/local/Ascend/nnal/atb/set_env.sh
+git clone --branch 26.0.0 https://gitcode.com/Ascend/MindSpeed-MM.git
+cd MindSpeed-MM
+bash scripts/install.sh --megatron --msid 96bc0a3bf3398bf45ac26e0bded95ee174ac449b
+pip install -r examples/qwen3vl/requirements.txt
+
+开源模型下载与权重转换
+步骤 1 下载 huggingface 原始权重
+# 创建一个目录存储 huggingface 文件
+mkdir -p ./model_from_hf/Qwen3-VL-8B-Instruct
+cd ./model_from_hf/Qwen3-VL-8B-Instruct
+# wget 获取权重文件，下载时间约 5-10 分钟
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/chat_template.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/config.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/generation_config.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/merges.txt
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/model-00001-of-00004.safetensors
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/model-00002-of-00004.safetensors
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/model-00003-of-00004.safetensors
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/model-00004-of-00004.safetensors
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/model.safetensors.index.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/preprocessor_config.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/tokenizer.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/tokenizer_config.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/video_preprocessor_config.json
+wget https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/resolve/main/vocab.json
+
+步骤 2 验证模型权重文件完整性
+# 利用 sha256sum 计算 sha256 数值
+# 打开文件明细可获取 sha256 值，https://huggingface.co/Qwen/Qwen3-VL-8B-Instruct/blob/main/model-00001-
+of-00004.safetensors
+sha256sum model-00001-of-00004.safetensors
+sha256sum model-00002-of-00004.safetensors
+sha256sum model-00003-of-00004.safetensors
+sha256sum model-00004-of-00004.safetensors
+步骤 3 权重转换
+mm-convert Qwen3VLConverter hf_to_dcp \
+ --hf_dir ./model_from_hf/Qwen3-VL-8B-Instruct B \
+ --dcp_dir ./ckpt/Qwen3-VL-8B-dcp
+# 转换后的目录结构为：
+# ———— Qwen3-VL-xxB-dcp
+# |—— release
+# |—— latest_checkpointed_iteration.txt
 
 
 Environment
